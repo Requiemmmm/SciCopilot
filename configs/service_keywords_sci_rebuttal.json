@@ -1,0 +1,57 @@
+{
+  "Statistical Significance Protocol": {
+    "BootstrapCI": [
+      "paired bootstrap",
+      "bootstrap confidence interval"
+    ],
+    "WilcoxonHolm": [
+      "wilcoxon signed-rank",
+      "holm-bonferroni"
+    ],
+    "McNemarTest": [
+      "mcnemar"
+    ]
+  },
+  "Ablation & Control Protocol": {
+    "LeaveOneOut": [
+      "leave-one-module-out",
+      "leave-one-out ablation"
+    ],
+    "ComputeMatched": [
+      "flops-matched",
+      "iso-compute"
+    ],
+    "SeedSensitivity": [
+      "multi-seed variance",
+      "variance decomposition"
+    ]
+  },
+  "Efficiency Profiling Standard": {
+    "CUDAEvents": [
+      "cuda event",
+      "torch.cuda.event"
+    ],
+    "PeakVRAM": [
+      "peak gpu memory",
+      "max_memory_allocated"
+    ],
+    "ThroughputTokens": [
+      "token-per-second",
+      "pareto frontier"
+    ]
+  },
+  "Generalization Audit Protocol": {
+    "OODShift": [
+      "zero-shot out-of-distribution",
+      "domain transfer"
+    ],
+    "TemporalSplit": [
+      "chronological",
+      "future-holdout"
+    ],
+    "AdversarialPerturb": [
+      "perturbation robustness",
+      "stress test"
+    ]
+  }
+}

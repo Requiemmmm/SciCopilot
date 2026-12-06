@@ -1,0 +1,131 @@
+{
+  "summary": {
+    "ACSR_PA": 99.17,
+    "DAR_DR": 81.67,
+    "Gap_LSR_SVR": 89.29,
+    "ICSR_IA": 99.68,
+    "SVR": 9.88,
+    "VER": 38.69,
+    "count": 840
+  },
+  "records": [
+    {
+      "actual_metrics": {
+        "primary_pvalue": 0.11470273038255883
+      },
+      "blind_audit_passed": true,
+      "cfg_idx": 0,
+      "error": null,
+      "executed_ok": true,
+      "expected_metrics": {
+        "primary_pvalue": 0.114703
+      },
+      "id": "sci_exp_001",
+      "lexical_dr": false,
+      "lexical_ia": 1,
+      "lexical_ia_total": 1,
+      "lexical_pa": true,
+      "lint_issues": [],
+      "metric_comparison": {
+        "primary_pvalue": {
+          "abs_err": 2.7e-07,
+          "actual": 0.11470273038255883,
+          "expected": 0.114703,
+          "ok": true
+        }
+      },
+      "metrics_file_ok": true,
+      "num_stages": 1,
+      "numeric_match": true,
+      "scientific_valid": true
+    },
+    {
+      "actual_metrics": {},
+      "blind_audit_passed": false,
+      "cfg_idx": 2,
+      "error": "Traceback (most recent call last):\n  File \"/tmp/sandbox/run_exp.py\", line 19, in <module>\n    json.dump(results, f)\nNameError: name 'json' is not defined\n",
+      "executed_ok": false,
+      "expected_metrics": {
+        "primary_pvalue": 0.00015
+      },
+      "id": "sci_exp_001",
+      "lexical_dr": true,
+      "lexical_ia": 1,
+      "lexical_ia_total": 1,
+      "lexical_pa": true,
+      "lint_issues": [],
+      "metric_comparison": {},
+      "metrics_file_ok": false,
+      "num_stages": 1,
+      "numeric_match": false,
+      "scientific_valid": false
+    },
+    {
+      "actual_metrics": {},
+      "blind_audit_passed": false,
+      "cfg_idx": 0,
+      "error": "Traceback (most recent call last):\n  File \"/tmp/sandbox/run_exp.py\", line 4, in <module>\n    from sklearn.impute import IterativeImputer\n  File \"/opt/conda/envs/scicopilot/lib/python3.10/site-packages/sklearn/impute/__init__.py\", line 22, in __getattr__\n    raise ImportError(\nImportError: IterativeImputer is experimental and the API might change without any deprecation cycle. To use it, you need to explicitly import enable_iterative_imputer:\nfrom sklearn.experimental import enable_iterative_imputer\n",
+      "executed_ok": false,
+      "expected_metrics": {
+        "primary_pvalue": 0.102998
+      },
+      "id": "sci_exp_002",
+      "lexical_dr": true,
+      "lexical_ia": 1,
+      "lexical_ia_total": 1,
+      "lexical_pa": true,
+      "lint_issues": [],
+      "metric_comparison": {},
+      "metrics_file_ok": false,
+      "num_stages": 1,
+      "numeric_match": false,
+      "scientific_valid": false
+    },
+    {
+      "actual_metrics": {},
+      "blind_audit_passed": false,
+      "cfg_idx": 1,
+      "error": "49, in <module>\n    main()\n  File \"/tmp/sandbox/run_exp.py\", line 19, in main\n    gkf = GroupKFold(n_splits=1)\n  File \"/opt/conda/envs/scicopilot/lib/python3.10/site-packages/sklearn/model_selection/_split.py\", line 608, in __init__\n    super().__init__(n_splits, shuffle=shuffle, random_state=random_state)\n  File \"/opt/conda/envs/scicopilot/lib/python3.10/site-packages/sklearn/model_selection/_split.py\", line 355, in __init__\n    raise ValueError(\nValueError: k-fold cross-validation requires at least one train/test split by setting n_splits=2 or more, got n_splits=1.\n",
+      "executed_ok": false,
+      "expected_metrics": {
+        "primary_pvalue": 0.0
+      },
+      "id": "sci_exp_002",
+      "lexical_dr": true,
+      "lexical_ia": 1,
+      "lexical_ia_total": 1,
+      "lexical_pa": true,
+      "lint_issues": [],
+      "metric_comparison": {},
+      "metrics_file_ok": false,
+      "num_stages": 1,
+      "numeric_match": false,
+      "scientific_valid": false
+    },
+    {
+      "actual_metrics": {},
+      "blind_audit_passed": false,
+      "cfg_idx": 1,
+      "error": "does not accept missing values encoded as NaN natively. For supervised learning, you might want to consider sklearn.ensemble.HistGradientBoostingClassifier and Regressor which accept missing values encoded as NaNs natively. Alternatively, it is possible to preprocess the data, for instance by using an imputer transformer in a pipeline or drop samples with missing values. See https://scikit-learn.org/stable/modules/impute.html You can find a list of all estimators that handle NaN values at the following page: https://scikit-learn.org/stable/modules/impute.html#estimators-that-handle-nan-values\n",
+      "executed_ok": false,
+      "expected_metrics": {
+        "mean_metric": 0.828867,
+        "n_folds": 5
+      },
+      "id": "sci_exp_120",
+      "lexical_dr": true,
+      "lexical_ia": 3,
+      "lexical_ia_total": 3,
+      "lexical_pa": true,
+      "lint_issues": [
+        "Matthews correlation bug: `matthews_corrcoef(y_val, pred_val)` requires discrete class predictions `pipe.predict(X_val)`, not probabilities."
+      ],
+      "metric_comparison": {},
+      "metrics_file_ok": false,
+      "num_stages": 3,
+      "numeric_match": false,
+      "scientific_valid": false
+    }
+  ],
+  "note": "curated demo sample; full 1,200-instance outputs are regenerated by scripts/run_sci_benchmark.py"
+}

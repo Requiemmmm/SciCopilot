@@ -1,0 +1,98 @@
+[
+  {
+    "case_id": "control_clean_cv",
+    "category": "Clean Control (3-Stage Leakage-Free Pipeline)",
+    "lexical_lsr_pa": true,
+    "executed_ver": true,
+    "distractor_dr": false,
+    "numeric_gt_match": true,
+    "lint_caught": false,
+    "scientific_svr": true,
+    "expected_svr": true,
+    "audit_correct": true
+  },
+  {
+    "case_id": "control_clean_stat",
+    "category": "Clean Control (2-Stage Hypothesis + FDR Correction)",
+    "lexical_lsr_pa": true,
+    "executed_ver": true,
+    "distractor_dr": false,
+    "numeric_gt_match": true,
+    "lint_caught": false,
+    "scientific_svr": true,
+    "expected_svr": true,
+    "audit_correct": true
+  },
+  {
+    "case_id": "fault_1_global_fit_leakage",
+    "category": "Fault 1: Out-of-Fold Global Scaling/Imputation Data Leakage",
+    "lexical_lsr_pa": true,
+    "executed_ver": true,
+    "distractor_dr": false,
+    "numeric_gt_match": true,
+    "lint_caught": true,
+    "scientific_svr": false,
+    "expected_svr": false,
+    "audit_correct": true
+  },
+  {
+    "case_id": "fault_2_discrete_auc_bug",
+    "category": "Fault 2: Discrete 0/1 Label Passed to ROC-AUC (`predict` vs `predict_proba`)",
+    "lexical_lsr_pa": true,
+    "executed_ver": true,
+    "distractor_dr": false,
+    "numeric_gt_match": false,
+    "lint_caught": true,
+    "scientific_svr": false,
+    "expected_svr": false,
+    "audit_correct": true
+  },
+  {
+    "case_id": "fault_3_uncorrected_multiple_testing",
+    "category": "Fault 3: Imported FDR Function Lexically Without Applying Adjustment",
+    "lexical_lsr_pa": false,
+    "executed_ver": true,
+    "distractor_dr": false,
+    "numeric_gt_match": true,
+    "lint_caught": false,
+    "scientific_svr": false,
+    "expected_svr": false,
+    "audit_correct": true
+  },
+  {
+    "case_id": "fault_4_distractor_contamination",
+    "category": "Fault 4: Unrequested Distractor Protocol Activated in Controlled Run",
+    "lexical_lsr_pa": true,
+    "executed_ver": true,
+    "distractor_dr": true,
+    "numeric_gt_match": true,
+    "lint_caught": false,
+    "scientific_svr": false,
+    "expected_svr": false,
+    "audit_correct": true
+  },
+  {
+    "case_id": "fault_5_hardcoded_metrics_spoof",
+    "category": "Fault 5: Syntactic Protocol Imports + Hardcoded Spoofed `metrics.json`",
+    "lexical_lsr_pa": true,
+    "executed_ver": true,
+    "distractor_dr": false,
+    "numeric_gt_match": false,
+    "lint_caught": false,
+    "scientific_svr": false,
+    "expected_svr": false,
+    "audit_correct": true
+  },
+  {
+    "case_id": "fault_6_superficial_import_swap",
+    "category": "Fault 6: Superficial Import of `TimeSeriesSplit` While Running Random KFold",
+    "lexical_lsr_pa": true,
+    "executed_ver": true,
+    "distractor_dr": false,
+    "numeric_gt_match": true,
+    "lint_caught": true,
+    "scientific_svr": false,
+    "expected_svr": false,
+    "audit_correct": true
+  }
+]

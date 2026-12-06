@@ -1,0 +1,42 @@
+{
+  "Dataset Provenance & Versioning": {
+    "HFDatasets": "datasets.load_dataset",
+    "DVC": "dvc.api.open",
+    "OpenML": "sklearn.datasets.fetch_openml"
+  },
+  "Distributed Finetuning Engine": {
+    "DeepSpeed": "deepspeed.initialize",
+    "PyTorchFSDP": "torch.distributed.fsdp.FullyShardedDataParallel",
+    "PEFTLoRA": "peft.get_peft_model"
+  },
+  "High-Throughput Inference Engine": {
+    "vLLM": "vllm.LLM",
+    "SGLang": "sglang.Engine",
+    "TensorRTLLM": "tensorrt_llm.LLM"
+  },
+  "Benchmark Evaluation Harness": {
+    "LMEval": "lm_eval.simple_evaluate",
+    "EvalPlus": "evalplus.evaluate",
+    "OpenCompass": "opencompass.run"
+  },
+  "Experiment Tracking & Artifact": {
+    "WandB": "wandb.init",
+    "MLflow": "mlflow.start_run",
+    "TensorBoard": "torch.utils.tensorboard.SummaryWriter"
+  },
+  "Checkpoint Quantization & Export": {
+    "AutoAWQ": "awq.AutoAWQForCausalLM",
+    "BitsAndBytes": "transformers.BitsAndBytesConfig",
+    "AutoGPTQ": "auto_gptq.AutoGPTQForCausalLM"
+  },
+  "Hyperparameter Sweep Controller": {
+    "Optuna": "optuna.create_study",
+    "RayTune": "ray.tune.Tuner",
+    "HydraSweeper": "hydra.initialize"
+  },
+  "Safety & Alignment Guardrail": {
+    "NeMoGuardrails": "nemoguardrails.LLMRails",
+    "GuardrailsAI": "guardrails.Guard",
+    "LlamaGuard": "safety_audit.LlamaGuardRunner"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "Dataset Provenance & Versioning": {
+    "HFDatasets": ["load_dataset", "datasets."],
+    "DVC": ["dvc.api", "dvc."],
+    "OpenML": ["fetch_openml"]
+  },
+  "Distributed Finetuning Engine": {
+    "DeepSpeed": ["deepspeed"],
+    "PyTorchFSDP": ["FullyShardedDataParallel", "torch.distributed.fsdp"],
+    "PEFTLoRA": ["get_peft_model", "LoraConfig"]
+  },
+  "High-Throughput Inference Engine": {
+    "vLLM": ["from vllm", "import vllm", "vllm.LLM", "SamplingParams"],
+    "SGLang": ["sglang"],
+    "TensorRTLLM": ["tensorrt_llm"]
+  },
+  "Benchmark Evaluation Harness": {
+    "LMEval": ["lm_eval", "simple_evaluate"],
+    "EvalPlus": ["evalplus"],
+    "OpenCompass": ["opencompass"]
+  },
+  "Experiment Tracking & Artifact": {
+    "WandB": ["wandb.init", "wandb.log", "import wandb"],
+    "MLflow": ["mlflow.start_run", "mlflow.log_metric", "mlflow.log_metrics", "import mlflow"],
+    "TensorBoard": ["SummaryWriter", "tensorboard"]
+  },
+  "Checkpoint Quantization & Export": {
+    "AutoAWQ": ["AutoAWQForCausalLM", "awq"],
+    "BitsAndBytes": ["BitsAndBytesConfig", "bitsandbytes"],
+    "AutoGPTQ": ["AutoGPTQForCausalLM", "auto_gptq"]
+  },
+  "Hyperparameter Sweep Controller": {
+    "Optuna": ["optuna.create_study", "import optuna"],
+    "RayTune": ["ray.tune", "tune.Tuner"],
+    "HydraSweeper": ["hydra.initialize", "import hydra"]
+  },
+  "Safety & Alignment Guardrail": {
+    "NeMoGuardrails": ["nemoguardrails", "LLMRails"],
+    "GuardrailsAI": ["guardrails.Guard", "import guardrails"],
+    "LlamaGuard": ["LlamaGuardRunner", "safety_audit"]
+  }
+}

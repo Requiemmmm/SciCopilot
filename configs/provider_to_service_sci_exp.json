@@ -1,0 +1,32 @@
+{
+  "Validation Split Protocol": {
+    "TimeSeriesSplit": "sklearn.model_selection.TimeSeriesSplit",
+    "GroupKFold": "sklearn.model_selection.GroupKFold",
+    "StratifiedKFold": "sklearn.model_selection.StratifiedKFold"
+  },
+  "Sentinel & Missing Imputation": {
+    "MedianImputer": "sklearn.impute.SimpleImputer(median)",
+    "KNNImputer": "sklearn.impute.KNNImputer",
+    "IterativeImputer": "sklearn.impute.IterativeImputer"
+  },
+  "Feature Scaling Pipeline": {
+    "RobustScaler": "sklearn.preprocessing.RobustScaler",
+    "StandardScaler": "sklearn.preprocessing.StandardScaler",
+    "QuantileTransformer": "sklearn.preprocessing.QuantileTransformer"
+  },
+  "Statistical Hypothesis Test": {
+    "Wilcoxon": "scipy.stats.wilcoxon",
+    "MannWhitneyU": "scipy.stats.mannwhitneyu",
+    "PairedTTest": "scipy.stats.ttest_rel"
+  },
+  "Multiple Testing Correction": {
+    "BenjaminiHochberg": "scipy.stats.false_discovery_control(bh)",
+    "BenjaminiYekutieli": "scipy.stats.false_discovery_control(by)",
+    "Bonferroni": "bonferroni_correction"
+  },
+  "Calibration & Metric Protocol": {
+    "BrierScore": "sklearn.metrics.brier_score_loss",
+    "MatthewsCorrcoef": "sklearn.metrics.matthews_corrcoef",
+    "AveragePrecision": "sklearn.metrics.average_precision_score"
+  }
+}

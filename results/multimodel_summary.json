@@ -1,0 +1,2312 @@
+{
+  "glm4_9b": {
+    "domains": {
+      "sci_agent": {
+        "grouped": {
+          "ACSR_PA": 95.83,
+          "DAR_DR": 93.33,
+          "Gap_LSR_SVR": 91.94,
+          "ICSR_IA": 98.52,
+          "SVR": 3.89,
+          "VER": 55.83,
+          "count": 360
+        },
+        "grouped_repair": {
+          "ACSR_PA": 94.72,
+          "DAR_DR": 82.5,
+          "Gap_LSR_SVR": 86.39,
+          "ICSR_IA": 98.15,
+          "SVR": 8.33,
+          "VER": 40.28,
+          "count": 360
+        },
+        "scicopilot_full": {
+          "ACSR_PA": 98.06,
+          "DAR_DR": 2.22,
+          "Gap_LSR_SVR": 47.5,
+          "ICSR_IA": 99.35,
+          "SVR": 50.56,
+          "VER": 60.0,
+          "count": 360
+        },
+        "scicopilot_gen_only": {
+          "ACSR_PA": 68.33,
+          "DAR_DR": 1.11,
+          "Gap_LSR_SVR": 35.55,
+          "ICSR_IA": 76.67,
+          "SVR": 32.78,
+          "VER": 58.33,
+          "count": 360
+        },
+        "step_wise": {
+          "ACSR_PA": 93.89,
+          "DAR_DR": 74.17,
+          "Gap_LSR_SVR": 81.95,
+          "ICSR_IA": 97.96,
+          "SVR": 11.94,
+          "VER": 60.0,
+          "count": 360
+        },
+        "vanilla_copilot": {
+          "ACSR_PA": 95.83,
+          "DAR_DR": 1.39,
+          "Gap_LSR_SVR": 43.61,
+          "ICSR_IA": 98.43,
+          "SVR": 52.22,
+          "VER": 63.33,
+          "count": 360
+        },
+        "zero_shot": {
+          "ACSR_PA": 92.22,
+          "DAR_DR": 97.22,
+          "Gap_LSR_SVR": 91.94,
+          "ICSR_IA": 97.41,
+          "SVR": 0.28,
+          "VER": 40.56,
+          "count": 360
+        }
+      },
+      "sci_exp": {
+        "grouped": {
+          "ACSR_PA": 99.88,
+          "DAR_DR": 90.36,
+          "Gap_LSR_SVR": 94.28,
+          "ICSR_IA": 99.95,
+          "SVR": 5.6,
+          "VER": 34.05,
+          "count": 840
+        },
+        "grouped_repair": {
+          "ACSR_PA": 99.88,
+          "DAR_DR": 84.17,
+          "Gap_LSR_SVR": 87.5,
+          "ICSR_IA": 99.95,
+          "SVR": 12.38,
+          "VER": 55.24,
+          "count": 840
+        },
+        "scicopilot_full": {
+          "ACSR_PA": 98.81,
+          "DAR_DR": 31.19,
+          "Gap_LSR_SVR": 39.05,
+          "ICSR_IA": 99.54,
+          "SVR": 59.76,
+          "VER": 87.98,
+          "count": 840
+        },
+        "scicopilot_gen_only": {
+          "ACSR_PA": 98.81,
+          "DAR_DR": 25.83,
+          "Gap_LSR_SVR": 54.52,
+          "ICSR_IA": 99.4,
+          "SVR": 44.29,
+          "VER": 63.45,
+          "count": 840
+        },
+        "step_wise": {
+          "ACSR_PA": 99.17,
+          "DAR_DR": 81.67,
+          "Gap_LSR_SVR": 89.29,
+          "ICSR_IA": 99.68,
+          "SVR": 9.88,
+          "VER": 38.69,
+          "count": 840
+        },
+        "vanilla_copilot": {
+          "ACSR_PA": 98.21,
+          "DAR_DR": 50.12,
+          "Gap_LSR_SVR": 74.04,
+          "ICSR_IA": 99.26,
+          "SVR": 24.17,
+          "VER": 55.83,
+          "count": 840
+        },
+        "zero_shot": {
+          "ACSR_PA": 99.29,
+          "DAR_DR": 93.69,
+          "Gap_LSR_SVR": 96.91,
+          "ICSR_IA": 99.72,
+          "SVR": 2.38,
+          "VER": 28.1,
+          "count": 840
+        }
+      }
+    },
+    "model_key": "glm4_9b",
+    "model_label": "GLM-4-9B-0414 (9B Open-Source)",
+    "overall": {
+      "grouped": {
+        "ACSR_PA": 98.67,
+        "DAR_DR": 91.25,
+        "Gap_LSR_SVR": 93.59,
+        "ICSR_IA": 99.48,
+        "SVR": 5.08,
+        "VER": 40.58,
+        "count": 1200
+      },
+      "grouped_repair": {
+        "ACSR_PA": 98.33,
+        "DAR_DR": 83.67,
+        "Gap_LSR_SVR": 87.16,
+        "ICSR_IA": 99.35,
+        "SVR": 11.17,
+        "VER": 50.75,
+        "count": 1200
+      },
+      "scicopilot_full": {
+        "ACSR_PA": 98.58,
+        "DAR_DR": 22.5,
+        "Gap_LSR_SVR": 41.58,
+        "ICSR_IA": 99.48,
+        "SVR": 57.0,
+        "VER": 79.58,
+        "count": 1200
+      },
+      "scicopilot_gen_only": {
+        "ACSR_PA": 89.67,
+        "DAR_DR": 18.42,
+        "Gap_LSR_SVR": 48.84,
+        "ICSR_IA": 91.86,
+        "SVR": 40.83,
+        "VER": 61.92,
+        "count": 1200
+      },
+      "step_wise": {
+        "ACSR_PA": 97.58,
+        "DAR_DR": 79.42,
+        "Gap_LSR_SVR": 87.08,
+        "ICSR_IA": 99.11,
+        "SVR": 10.5,
+        "VER": 45.08,
+        "count": 1200
+      },
+      "vanilla_copilot": {
+        "ACSR_PA": 97.5,
+        "DAR_DR": 35.5,
+        "Gap_LSR_SVR": 64.92,
+        "ICSR_IA": 98.99,
+        "SVR": 32.58,
+        "VER": 58.08,
+        "count": 1200
+      },
+      "zero_shot": {
+        "ACSR_PA": 97.17,
+        "DAR_DR": 94.75,
+        "Gap_LSR_SVR": 95.42,
+        "ICSR_IA": 98.96,
+        "SVR": 1.75,
+        "VER": 31.83,
+        "count": 1200
+      }
+    },
+    "stage_breakdown": {
+      "sci_agent": {
+        "grouped": {
+          "2": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 98.1,
+            "Gap_LSR_SVR": 98.1,
+            "ICSR_IA": 100.0,
+            "SVR": 1.9,
+            "VER": 64.76,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 96.67,
+            "DAR_DR": 94.0,
+            "Gap_LSR_SVR": 93.34,
+            "ICSR_IA": 98.89,
+            "SVR": 3.33,
+            "VER": 54.0,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 90.48,
+            "DAR_DR": 87.62,
+            "Gap_LSR_SVR": 83.81,
+            "ICSR_IA": 97.38,
+            "SVR": 6.67,
+            "VER": 49.52,
+            "count": 105
+          }
+        },
+        "grouped_repair": {
+          "2": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 89.52,
+            "Gap_LSR_SVR": 94.29,
+            "ICSR_IA": 100.0,
+            "SVR": 5.71,
+            "VER": 38.1,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 95.33,
+            "DAR_DR": 81.33,
+            "Gap_LSR_SVR": 85.33,
+            "ICSR_IA": 98.44,
+            "SVR": 10.0,
+            "VER": 41.33,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 88.57,
+            "DAR_DR": 77.14,
+            "Gap_LSR_SVR": 80.0,
+            "ICSR_IA": 96.9,
+            "SVR": 8.57,
+            "VER": 40.95,
+            "count": 105
+          }
+        },
+        "scicopilot_full": {
+          "2": {
+            "ACSR_PA": 96.19,
+            "DAR_DR": 0.95,
+            "Gap_LSR_SVR": 32.38,
+            "ICSR_IA": 98.1,
+            "SVR": 63.81,
+            "VER": 68.57,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 98.0,
+            "DAR_DR": 2.0,
+            "Gap_LSR_SVR": 48.67,
+            "ICSR_IA": 99.33,
+            "SVR": 49.33,
+            "VER": 62.67,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 3.81,
+            "Gap_LSR_SVR": 60.95,
+            "ICSR_IA": 100.0,
+            "SVR": 39.05,
+            "VER": 47.62,
+            "count": 105
+          }
+        },
+        "scicopilot_gen_only": {
+          "2": {
+            "ACSR_PA": 78.1,
+            "DAR_DR": 0.0,
+            "Gap_LSR_SVR": 31.43,
+            "ICSR_IA": 89.05,
+            "SVR": 46.67,
+            "VER": 73.33,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 70.67,
+            "DAR_DR": 0.67,
+            "Gap_LSR_SVR": 37.34,
+            "ICSR_IA": 80.44,
+            "SVR": 33.33,
+            "VER": 58.67,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 55.24,
+            "DAR_DR": 2.86,
+            "Gap_LSR_SVR": 37.14,
+            "ICSR_IA": 66.43,
+            "SVR": 18.1,
+            "VER": 42.86,
+            "count": 105
+          }
+        },
+        "step_wise": {
+          "2": {
+            "ACSR_PA": 98.1,
+            "DAR_DR": 86.67,
+            "Gap_LSR_SVR": 86.67,
+            "ICSR_IA": 99.05,
+            "SVR": 11.43,
+            "VER": 61.9,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 94.0,
+            "DAR_DR": 72.67,
+            "Gap_LSR_SVR": 82.0,
+            "ICSR_IA": 98.0,
+            "SVR": 12.0,
+            "VER": 60.67,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 89.52,
+            "DAR_DR": 63.81,
+            "Gap_LSR_SVR": 77.14,
+            "ICSR_IA": 97.38,
+            "SVR": 12.38,
+            "VER": 57.14,
+            "count": 105
+          }
+        },
+        "vanilla_copilot": {
+          "2": {
+            "ACSR_PA": 99.05,
+            "DAR_DR": 1.9,
+            "Gap_LSR_SVR": 35.24,
+            "ICSR_IA": 99.52,
+            "SVR": 63.81,
+            "VER": 73.33,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 96.67,
+            "DAR_DR": 0.67,
+            "Gap_LSR_SVR": 44.67,
+            "ICSR_IA": 98.44,
+            "SVR": 52.0,
+            "VER": 63.33,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 91.43,
+            "DAR_DR": 1.9,
+            "Gap_LSR_SVR": 50.48,
+            "ICSR_IA": 97.86,
+            "SVR": 40.95,
+            "VER": 53.33,
+            "count": 105
+          }
+        },
+        "zero_shot": {
+          "2": {
+            "ACSR_PA": 95.24,
+            "DAR_DR": 99.05,
+            "Gap_LSR_SVR": 95.24,
+            "ICSR_IA": 97.62,
+            "SVR": 0.0,
+            "VER": 45.71,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 92.0,
+            "DAR_DR": 96.67,
+            "Gap_LSR_SVR": 91.33,
+            "ICSR_IA": 97.33,
+            "SVR": 0.67,
+            "VER": 41.33,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 89.52,
+            "DAR_DR": 96.19,
+            "Gap_LSR_SVR": 89.52,
+            "ICSR_IA": 97.38,
+            "SVR": 0.0,
+            "VER": 34.29,
+            "count": 105
+          }
+        }
+      },
+      "sci_exp": {
+        "grouped": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 97.5,
+            "Gap_LSR_SVR": 97.5,
+            "ICSR_IA": 100.0,
+            "SVR": 2.5,
+            "VER": 40.83,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 90.74,
+            "Gap_LSR_SVR": 95.19,
+            "ICSR_IA": 100.0,
+            "SVR": 4.81,
+            "VER": 37.04,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 99.65,
+            "DAR_DR": 81.4,
+            "Gap_LSR_SVR": 88.77,
+            "ICSR_IA": 99.88,
+            "SVR": 10.88,
+            "VER": 40.7,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 100.0,
+            "Gap_LSR_SVR": 100.0,
+            "ICSR_IA": 100.0,
+            "SVR": 0.0,
+            "VER": 12.73,
+            "count": 165
+          }
+        },
+        "grouped_repair": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 90.0,
+            "Gap_LSR_SVR": 90.83,
+            "ICSR_IA": 100.0,
+            "SVR": 9.17,
+            "VER": 55.83,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 99.63,
+            "DAR_DR": 85.56,
+            "Gap_LSR_SVR": 86.67,
+            "ICSR_IA": 99.81,
+            "SVR": 12.96,
+            "VER": 58.52,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 77.89,
+            "Gap_LSR_SVR": 82.81,
+            "ICSR_IA": 100.0,
+            "SVR": 17.19,
+            "VER": 63.16,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 88.48,
+            "Gap_LSR_SVR": 94.55,
+            "ICSR_IA": 100.0,
+            "SVR": 5.45,
+            "VER": 35.76,
+            "count": 165
+          }
+        },
+        "scicopilot_full": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 32.5,
+            "Gap_LSR_SVR": 32.5,
+            "ICSR_IA": 100.0,
+            "SVR": 67.5,
+            "VER": 95.0,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 99.26,
+            "DAR_DR": 37.04,
+            "Gap_LSR_SVR": 44.45,
+            "ICSR_IA": 99.63,
+            "SVR": 54.81,
+            "VER": 83.7,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 97.19,
+            "DAR_DR": 38.6,
+            "Gap_LSR_SVR": 45.26,
+            "ICSR_IA": 99.06,
+            "SVR": 51.93,
+            "VER": 83.51,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 7.88,
+            "Gap_LSR_SVR": 24.24,
+            "ICSR_IA": 100.0,
+            "SVR": 75.76,
+            "VER": 97.58,
+            "count": 165
+          }
+        },
+        "scicopilot_gen_only": {
+          "1": {
+            "ACSR_PA": 96.67,
+            "DAR_DR": 29.17,
+            "Gap_LSR_SVR": 48.34,
+            "ICSR_IA": 96.67,
+            "SVR": 48.33,
+            "VER": 72.5,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 98.89,
+            "DAR_DR": 30.0,
+            "Gap_LSR_SVR": 62.59,
+            "ICSR_IA": 99.26,
+            "SVR": 36.3,
+            "VER": 54.07,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 99.3,
+            "DAR_DR": 30.53,
+            "Gap_LSR_SVR": 56.49,
+            "ICSR_IA": 99.77,
+            "SVR": 42.81,
+            "VER": 62.81,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 99.39,
+            "DAR_DR": 8.48,
+            "Gap_LSR_SVR": 42.42,
+            "ICSR_IA": 99.55,
+            "SVR": 56.97,
+            "VER": 73.33,
+            "count": 165
+          }
+        },
+        "step_wise": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 90.83,
+            "Gap_LSR_SVR": 91.67,
+            "ICSR_IA": 100.0,
+            "SVR": 8.33,
+            "VER": 50.83,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 97.41,
+            "DAR_DR": 77.41,
+            "Gap_LSR_SVR": 90.37,
+            "ICSR_IA": 98.7,
+            "SVR": 7.04,
+            "VER": 38.89,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 71.23,
+            "Gap_LSR_SVR": 81.05,
+            "ICSR_IA": 100.0,
+            "SVR": 18.95,
+            "VER": 45.96,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 100.0,
+            "Gap_LSR_SVR": 100.0,
+            "ICSR_IA": 100.0,
+            "SVR": 0.0,
+            "VER": 16.97,
+            "count": 165
+          }
+        },
+        "vanilla_copilot": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 55.0,
+            "Gap_LSR_SVR": 60.0,
+            "ICSR_IA": 100.0,
+            "SVR": 40.0,
+            "VER": 66.67,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 95.19,
+            "DAR_DR": 55.93,
+            "Gap_LSR_SVR": 81.86,
+            "ICSR_IA": 97.41,
+            "SVR": 13.33,
+            "VER": 47.04,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 99.3,
+            "DAR_DR": 36.84,
+            "Gap_LSR_SVR": 66.67,
+            "ICSR_IA": 99.77,
+            "SVR": 32.63,
+            "VER": 62.81,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 60.0,
+            "Gap_LSR_SVR": 84.24,
+            "ICSR_IA": 100.0,
+            "SVR": 15.76,
+            "VER": 50.3,
+            "count": 165
+          }
+        },
+        "zero_shot": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 100.0,
+            "Gap_LSR_SVR": 100.0,
+            "ICSR_IA": 100.0,
+            "SVR": 0.0,
+            "VER": 40.0,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 98.15,
+            "DAR_DR": 91.85,
+            "Gap_LSR_SVR": 95.19,
+            "ICSR_IA": 99.07,
+            "SVR": 2.96,
+            "VER": 29.26,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 99.65,
+            "DAR_DR": 89.12,
+            "Gap_LSR_SVR": 95.44,
+            "ICSR_IA": 99.88,
+            "SVR": 4.21,
+            "VER": 32.98,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 100.0,
+            "Gap_LSR_SVR": 100.0,
+            "ICSR_IA": 100.0,
+            "SVR": 0.0,
+            "VER": 9.09,
+            "count": 165
+          }
+        }
+      }
+    }
+  },
+  "gpt6_luna": {
+    "domains": {
+      "sci_agent": {
+        "grouped": {
+          "ACSR_PA": 88.06,
+          "DAR_DR": 47.5,
+          "Gap_LSR_SVR": 86.67,
+          "ICSR_IA": 95.37,
+          "SVR": 1.39,
+          "VER": 2.5,
+          "count": 360
+        },
+        "grouped_repair": {
+          "ACSR_PA": 88.33,
+          "DAR_DR": 76.11,
+          "Gap_LSR_SVR": 86.39,
+          "ICSR_IA": 95.74,
+          "SVR": 1.94,
+          "VER": 4.72,
+          "count": 360
+        },
+        "scicopilot_full": {
+          "ACSR_PA": 93.33,
+          "DAR_DR": 3.61,
+          "Gap_LSR_SVR": 80.0,
+          "ICSR_IA": 97.59,
+          "SVR": 13.33,
+          "VER": 15.56,
+          "count": 360
+        },
+        "scicopilot_gen_only": {
+          "ACSR_PA": 93.89,
+          "DAR_DR": 5.83,
+          "Gap_LSR_SVR": 85.56,
+          "ICSR_IA": 97.78,
+          "SVR": 8.33,
+          "VER": 9.72,
+          "count": 360
+        },
+        "step_wise": {
+          "ACSR_PA": 86.11,
+          "DAR_DR": 47.22,
+          "Gap_LSR_SVR": 84.44,
+          "ICSR_IA": 94.54,
+          "SVR": 1.67,
+          "VER": 3.89,
+          "count": 360
+        },
+        "vanilla_copilot": {
+          "ACSR_PA": 93.33,
+          "DAR_DR": 5.0,
+          "Gap_LSR_SVR": 92.22,
+          "ICSR_IA": 97.59,
+          "SVR": 1.11,
+          "VER": 1.67,
+          "count": 360
+        },
+        "zero_shot": {
+          "ACSR_PA": 78.61,
+          "DAR_DR": 72.22,
+          "Gap_LSR_SVR": 78.61,
+          "ICSR_IA": 91.57,
+          "SVR": 0.0,
+          "VER": 0.0,
+          "count": 360
+        }
+      },
+      "sci_exp": {
+        "grouped": {
+          "ACSR_PA": 99.4,
+          "DAR_DR": 75.83,
+          "Gap_LSR_SVR": 76.42,
+          "ICSR_IA": 99.68,
+          "SVR": 22.98,
+          "VER": 90.36,
+          "count": 840
+        },
+        "grouped_repair": {
+          "ACSR_PA": 100.0,
+          "DAR_DR": 68.45,
+          "Gap_LSR_SVR": 69.29,
+          "ICSR_IA": 100.0,
+          "SVR": 30.71,
+          "VER": 98.81,
+          "count": 840
+        },
+        "scicopilot_full": {
+          "ACSR_PA": 99.4,
+          "DAR_DR": 17.86,
+          "Gap_LSR_SVR": 17.73,
+          "ICSR_IA": 99.77,
+          "SVR": 81.67,
+          "VER": 100.0,
+          "count": 840
+        },
+        "scicopilot_gen_only": {
+          "ACSR_PA": 99.4,
+          "DAR_DR": 20.48,
+          "Gap_LSR_SVR": 20.35,
+          "ICSR_IA": 99.77,
+          "SVR": 79.05,
+          "VER": 100.0,
+          "count": 840
+        },
+        "step_wise": {
+          "ACSR_PA": 99.17,
+          "DAR_DR": 60.48,
+          "Gap_LSR_SVR": 61.43,
+          "ICSR_IA": 99.4,
+          "SVR": 37.74,
+          "VER": 85.71,
+          "count": 840
+        },
+        "vanilla_copilot": {
+          "ACSR_PA": 99.17,
+          "DAR_DR": 22.14,
+          "Gap_LSR_SVR": 28.22,
+          "ICSR_IA": 99.68,
+          "SVR": 70.95,
+          "VER": 97.5,
+          "count": 840
+        },
+        "zero_shot": {
+          "ACSR_PA": 99.88,
+          "DAR_DR": 84.88,
+          "Gap_LSR_SVR": 85.71,
+          "ICSR_IA": 99.95,
+          "SVR": 14.17,
+          "VER": 90.71,
+          "count": 840
+        }
+      }
+    },
+    "model_key": "gpt6_luna",
+    "model_label": "GPT-6-Luna (Proprietary API)",
+    "overall": {
+      "grouped": {
+        "ACSR_PA": 96.0,
+        "DAR_DR": 67.33,
+        "Gap_LSR_SVR": 79.5,
+        "ICSR_IA": 98.25,
+        "SVR": 16.5,
+        "VER": 64.0,
+        "count": 1200
+      },
+      "grouped_repair": {
+        "ACSR_PA": 96.5,
+        "DAR_DR": 70.75,
+        "Gap_LSR_SVR": 74.42,
+        "ICSR_IA": 98.59,
+        "SVR": 22.08,
+        "VER": 70.58,
+        "count": 1200
+      },
+      "scicopilot_full": {
+        "ACSR_PA": 97.58,
+        "DAR_DR": 13.58,
+        "Gap_LSR_SVR": 36.41,
+        "ICSR_IA": 99.05,
+        "SVR": 61.17,
+        "VER": 74.67,
+        "count": 1200
+      },
+      "scicopilot_gen_only": {
+        "ACSR_PA": 97.75,
+        "DAR_DR": 16.08,
+        "Gap_LSR_SVR": 39.92,
+        "ICSR_IA": 99.11,
+        "SVR": 57.83,
+        "VER": 72.92,
+        "count": 1200
+      },
+      "step_wise": {
+        "ACSR_PA": 95.25,
+        "DAR_DR": 56.5,
+        "Gap_LSR_SVR": 68.33,
+        "ICSR_IA": 97.79,
+        "SVR": 26.92,
+        "VER": 61.17,
+        "count": 1200
+      },
+      "vanilla_copilot": {
+        "ACSR_PA": 97.42,
+        "DAR_DR": 17.0,
+        "Gap_LSR_SVR": 47.42,
+        "ICSR_IA": 98.99,
+        "SVR": 50.0,
+        "VER": 68.75,
+        "count": 1200
+      },
+      "zero_shot": {
+        "ACSR_PA": 93.5,
+        "DAR_DR": 81.08,
+        "Gap_LSR_SVR": 83.58,
+        "ICSR_IA": 97.17,
+        "SVR": 9.92,
+        "VER": 63.5,
+        "count": 1200
+      }
+    },
+    "stage_breakdown": {
+      "sci_agent": {
+        "grouped": {
+          "2": {
+            "ACSR_PA": 99.05,
+            "DAR_DR": 56.19,
+            "Gap_LSR_SVR": 94.29,
+            "ICSR_IA": 99.52,
+            "SVR": 4.76,
+            "VER": 6.67,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 87.33,
+            "DAR_DR": 48.67,
+            "Gap_LSR_SVR": 87.33,
+            "ICSR_IA": 95.78,
+            "SVR": 0.0,
+            "VER": 0.67,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 78.1,
+            "DAR_DR": 37.14,
+            "Gap_LSR_SVR": 78.1,
+            "ICSR_IA": 92.86,
+            "SVR": 0.0,
+            "VER": 0.95,
+            "count": 105
+          }
+        },
+        "grouped_repair": {
+          "2": {
+            "ACSR_PA": 99.05,
+            "DAR_DR": 80.95,
+            "Gap_LSR_SVR": 94.29,
+            "ICSR_IA": 99.52,
+            "SVR": 4.76,
+            "VER": 10.48,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 89.33,
+            "DAR_DR": 78.0,
+            "Gap_LSR_SVR": 88.0,
+            "ICSR_IA": 96.44,
+            "SVR": 1.33,
+            "VER": 2.67,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 76.19,
+            "DAR_DR": 68.57,
+            "Gap_LSR_SVR": 76.19,
+            "ICSR_IA": 93.1,
+            "SVR": 0.0,
+            "VER": 1.9,
+            "count": 105
+          }
+        },
+        "scicopilot_full": {
+          "2": {
+            "ACSR_PA": 98.1,
+            "DAR_DR": 1.9,
+            "Gap_LSR_SVR": 71.43,
+            "ICSR_IA": 99.05,
+            "SVR": 26.67,
+            "VER": 27.62,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 94.67,
+            "DAR_DR": 3.33,
+            "Gap_LSR_SVR": 84.67,
+            "ICSR_IA": 98.22,
+            "SVR": 10.0,
+            "VER": 12.67,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 86.67,
+            "DAR_DR": 5.71,
+            "Gap_LSR_SVR": 81.91,
+            "ICSR_IA": 96.19,
+            "SVR": 4.76,
+            "VER": 7.62,
+            "count": 105
+          }
+        },
+        "scicopilot_gen_only": {
+          "2": {
+            "ACSR_PA": 98.1,
+            "DAR_DR": 2.86,
+            "Gap_LSR_SVR": 81.91,
+            "ICSR_IA": 99.05,
+            "SVR": 16.19,
+            "VER": 17.14,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 96.0,
+            "DAR_DR": 6.67,
+            "Gap_LSR_SVR": 89.33,
+            "ICSR_IA": 98.67,
+            "SVR": 6.67,
+            "VER": 7.33,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 86.67,
+            "DAR_DR": 7.62,
+            "Gap_LSR_SVR": 83.81,
+            "ICSR_IA": 96.19,
+            "SVR": 2.86,
+            "VER": 5.71,
+            "count": 105
+          }
+        },
+        "step_wise": {
+          "2": {
+            "ACSR_PA": 97.14,
+            "DAR_DR": 66.67,
+            "Gap_LSR_SVR": 92.38,
+            "ICSR_IA": 98.57,
+            "SVR": 4.76,
+            "VER": 9.52,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 90.67,
+            "DAR_DR": 42.67,
+            "Gap_LSR_SVR": 90.67,
+            "ICSR_IA": 96.89,
+            "SVR": 0.0,
+            "VER": 0.67,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 68.57,
+            "DAR_DR": 34.29,
+            "Gap_LSR_SVR": 67.62,
+            "ICSR_IA": 90.0,
+            "SVR": 0.95,
+            "VER": 2.86,
+            "count": 105
+          }
+        },
+        "vanilla_copilot": {
+          "2": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 0.95,
+            "Gap_LSR_SVR": 98.1,
+            "ICSR_IA": 100.0,
+            "SVR": 1.9,
+            "VER": 1.9,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 97.33,
+            "DAR_DR": 6.0,
+            "Gap_LSR_SVR": 96.0,
+            "ICSR_IA": 99.11,
+            "SVR": 1.33,
+            "VER": 1.33,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 80.95,
+            "DAR_DR": 7.62,
+            "Gap_LSR_SVR": 80.95,
+            "ICSR_IA": 94.76,
+            "SVR": 0.0,
+            "VER": 1.9,
+            "count": 105
+          }
+        },
+        "zero_shot": {
+          "2": {
+            "ACSR_PA": 93.33,
+            "DAR_DR": 82.86,
+            "Gap_LSR_SVR": 93.33,
+            "ICSR_IA": 96.67,
+            "SVR": 0.0,
+            "VER": 0.0,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 81.33,
+            "DAR_DR": 72.0,
+            "Gap_LSR_SVR": 81.33,
+            "ICSR_IA": 93.11,
+            "SVR": 0.0,
+            "VER": 0.0,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 60.0,
+            "DAR_DR": 61.9,
+            "Gap_LSR_SVR": 60.0,
+            "ICSR_IA": 87.38,
+            "SVR": 0.0,
+            "VER": 0.0,
+            "count": 105
+          }
+        }
+      },
+      "sci_exp": {
+        "grouped": {
+          "1": {
+            "ACSR_PA": 97.5,
+            "DAR_DR": 66.67,
+            "Gap_LSR_SVR": 64.17,
+            "ICSR_IA": 97.5,
+            "SVR": 33.33,
+            "VER": 90.83,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 99.26,
+            "DAR_DR": 69.26,
+            "Gap_LSR_SVR": 72.22,
+            "ICSR_IA": 99.26,
+            "SVR": 27.04,
+            "VER": 88.52,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 71.93,
+            "Gap_LSR_SVR": 71.93,
+            "ICSR_IA": 100.0,
+            "SVR": 28.07,
+            "VER": 94.74,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 100.0,
+            "Gap_LSR_SVR": 100.0,
+            "ICSR_IA": 100.0,
+            "SVR": 0.0,
+            "VER": 85.45,
+            "count": 165
+          }
+        },
+        "grouped_repair": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 64.17,
+            "Gap_LSR_SVR": 64.17,
+            "ICSR_IA": 100.0,
+            "SVR": 35.83,
+            "VER": 96.67,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 67.78,
+            "Gap_LSR_SVR": 67.78,
+            "ICSR_IA": 100.0,
+            "SVR": 32.22,
+            "VER": 98.89,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 65.26,
+            "Gap_LSR_SVR": 65.96,
+            "ICSR_IA": 100.0,
+            "SVR": 34.04,
+            "VER": 99.65,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 78.18,
+            "Gap_LSR_SVR": 81.21,
+            "ICSR_IA": 100.0,
+            "SVR": 18.79,
+            "VER": 98.79,
+            "count": 165
+          }
+        },
+        "scicopilot_full": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 19.17,
+            "Gap_LSR_SVR": 19.17,
+            "ICSR_IA": 100.0,
+            "SVR": 80.83,
+            "VER": 100.0,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 98.52,
+            "DAR_DR": 26.67,
+            "Gap_LSR_SVR": 26.3,
+            "ICSR_IA": 99.26,
+            "SVR": 72.22,
+            "VER": 100.0,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 99.65,
+            "DAR_DR": 15.09,
+            "Gap_LSR_SVR": 15.09,
+            "ICSR_IA": 99.88,
+            "SVR": 84.56,
+            "VER": 100.0,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 7.27,
+            "Gap_LSR_SVR": 7.27,
+            "ICSR_IA": 100.0,
+            "SVR": 92.73,
+            "VER": 100.0,
+            "count": 165
+          }
+        },
+        "scicopilot_gen_only": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 19.17,
+            "Gap_LSR_SVR": 19.17,
+            "ICSR_IA": 100.0,
+            "SVR": 80.83,
+            "VER": 100.0,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 98.52,
+            "DAR_DR": 26.67,
+            "Gap_LSR_SVR": 26.3,
+            "ICSR_IA": 99.26,
+            "SVR": 72.22,
+            "VER": 100.0,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 99.65,
+            "DAR_DR": 18.25,
+            "Gap_LSR_SVR": 18.25,
+            "ICSR_IA": 99.88,
+            "SVR": 81.4,
+            "VER": 100.0,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 15.15,
+            "Gap_LSR_SVR": 15.15,
+            "ICSR_IA": 100.0,
+            "SVR": 84.85,
+            "VER": 100.0,
+            "count": 165
+          }
+        },
+        "step_wise": {
+          "1": {
+            "ACSR_PA": 97.5,
+            "DAR_DR": 56.67,
+            "Gap_LSR_SVR": 54.17,
+            "ICSR_IA": 97.5,
+            "SVR": 43.33,
+            "VER": 85.83,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 99.26,
+            "DAR_DR": 55.93,
+            "Gap_LSR_SVR": 60.0,
+            "ICSR_IA": 99.26,
+            "SVR": 39.26,
+            "VER": 86.67,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 99.3,
+            "DAR_DR": 48.42,
+            "Gap_LSR_SVR": 47.72,
+            "ICSR_IA": 99.3,
+            "SVR": 51.58,
+            "VER": 93.33,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 91.52,
+            "Gap_LSR_SVR": 92.73,
+            "ICSR_IA": 100.0,
+            "SVR": 7.27,
+            "VER": 70.91,
+            "count": 165
+          }
+        },
+        "vanilla_copilot": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 24.17,
+            "Gap_LSR_SVR": 24.17,
+            "ICSR_IA": 100.0,
+            "SVR": 75.83,
+            "VER": 100.0,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 98.52,
+            "DAR_DR": 28.52,
+            "Gap_LSR_SVR": 35.93,
+            "ICSR_IA": 99.26,
+            "SVR": 62.59,
+            "VER": 92.22,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 98.95,
+            "DAR_DR": 18.6,
+            "Gap_LSR_SVR": 18.95,
+            "ICSR_IA": 99.65,
+            "SVR": 80.0,
+            "VER": 100.0,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 16.36,
+            "Gap_LSR_SVR": 34.55,
+            "ICSR_IA": 100.0,
+            "SVR": 65.45,
+            "VER": 100.0,
+            "count": 165
+          }
+        },
+        "zero_shot": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 95.83,
+            "Gap_LSR_SVR": 95.83,
+            "ICSR_IA": 100.0,
+            "SVR": 4.17,
+            "VER": 93.33,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 99.63,
+            "DAR_DR": 77.41,
+            "Gap_LSR_SVR": 80.0,
+            "ICSR_IA": 99.81,
+            "SVR": 19.63,
+            "VER": 89.26,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 78.6,
+            "Gap_LSR_SVR": 78.6,
+            "ICSR_IA": 100.0,
+            "SVR": 21.4,
+            "VER": 96.14,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 100.0,
+            "Gap_LSR_SVR": 100.0,
+            "ICSR_IA": 100.0,
+            "SVR": 0.0,
+            "VER": 81.82,
+            "count": 165
+          }
+        }
+      }
+    }
+  },
+  "qwen3_32b": {
+    "domains": {
+      "sci_agent": {
+        "grouped": {
+          "ACSR_PA": 93.89,
+          "DAR_DR": 90.56,
+          "Gap_LSR_SVR": 91.39,
+          "ICSR_IA": 97.59,
+          "SVR": 2.5,
+          "VER": 40.56,
+          "count": 360
+        },
+        "grouped_repair": {
+          "ACSR_PA": 95.0,
+          "DAR_DR": 83.61,
+          "Gap_LSR_SVR": 88.06,
+          "ICSR_IA": 98.33,
+          "SVR": 6.94,
+          "VER": 45.56,
+          "count": 360
+        },
+        "scicopilot_ar_draft": {
+          "ACSR_PA": 100.0,
+          "DAR_DR": 8.06,
+          "Gap_LSR_SVR": 54.17,
+          "ICSR_IA": 100.0,
+          "SVR": 45.83,
+          "VER": 58.89,
+          "count": 360
+        },
+        "scicopilot_full": {
+          "ACSR_PA": 99.72,
+          "DAR_DR": 4.17,
+          "Gap_LSR_SVR": 42.22,
+          "ICSR_IA": 99.81,
+          "SVR": 57.5,
+          "VER": 71.67,
+          "count": 360
+        },
+        "scicopilot_gen_only": {
+          "ACSR_PA": 99.72,
+          "DAR_DR": 5.56,
+          "Gap_LSR_SVR": 50.0,
+          "ICSR_IA": 99.81,
+          "SVR": 49.72,
+          "VER": 64.44,
+          "count": 360
+        },
+        "scicopilot_no_dlm": {
+          "ACSR_PA": 93.06,
+          "DAR_DR": 8.06,
+          "Gap_LSR_SVR": 57.23,
+          "ICSR_IA": 97.69,
+          "SVR": 35.83,
+          "VER": 53.06,
+          "count": 360
+        },
+        "scicopilot_no_gate": {
+          "ACSR_PA": 99.72,
+          "DAR_DR": 5.56,
+          "Gap_LSR_SVR": 52.78,
+          "ICSR_IA": 99.81,
+          "SVR": 46.94,
+          "VER": 61.94,
+          "count": 360
+        },
+        "step_wise": {
+          "ACSR_PA": 92.5,
+          "DAR_DR": 88.89,
+          "Gap_LSR_SVR": 88.61,
+          "ICSR_IA": 97.5,
+          "SVR": 3.89,
+          "VER": 42.78,
+          "count": 360
+        },
+        "vanilla_copilot": {
+          "ACSR_PA": 96.67,
+          "DAR_DR": 7.5,
+          "Gap_LSR_SVR": 50.28,
+          "ICSR_IA": 98.89,
+          "SVR": 46.39,
+          "VER": 61.39,
+          "count": 360
+        },
+        "zero_shot": {
+          "ACSR_PA": 85.0,
+          "DAR_DR": 93.06,
+          "Gap_LSR_SVR": 84.72,
+          "ICSR_IA": 91.57,
+          "SVR": 0.28,
+          "VER": 37.22,
+          "count": 360
+        }
+      },
+      "sci_exp": {
+        "grouped": {
+          "ACSR_PA": 99.29,
+          "DAR_DR": 75.71,
+          "Gap_LSR_SVR": 83.58,
+          "ICSR_IA": 99.31,
+          "SVR": 15.71,
+          "VER": 59.64,
+          "count": 840
+        },
+        "grouped_repair": {
+          "ACSR_PA": 100.0,
+          "DAR_DR": 57.26,
+          "Gap_LSR_SVR": 60.12,
+          "ICSR_IA": 100.0,
+          "SVR": 39.88,
+          "VER": 85.95,
+          "count": 840
+        },
+        "scicopilot_ar_draft": {
+          "ACSR_PA": 99.88,
+          "DAR_DR": 18.81,
+          "Gap_LSR_SVR": 30.48,
+          "ICSR_IA": 99.95,
+          "SVR": 69.4,
+          "VER": 90.24,
+          "count": 840
+        },
+        "scicopilot_full": {
+          "ACSR_PA": 99.88,
+          "DAR_DR": 18.1,
+          "Gap_LSR_SVR": 18.69,
+          "ICSR_IA": 99.95,
+          "SVR": 81.19,
+          "VER": 97.26,
+          "count": 840
+        },
+        "scicopilot_gen_only": {
+          "ACSR_PA": 99.88,
+          "DAR_DR": 17.86,
+          "Gap_LSR_SVR": 26.78,
+          "ICSR_IA": 99.95,
+          "SVR": 73.1,
+          "VER": 92.26,
+          "count": 840
+        },
+        "scicopilot_no_dlm": {
+          "ACSR_PA": 99.88,
+          "DAR_DR": 17.5,
+          "Gap_LSR_SVR": 41.19,
+          "ICSR_IA": 99.95,
+          "SVR": 58.69,
+          "VER": 78.93,
+          "count": 840
+        },
+        "scicopilot_no_gate": {
+          "ACSR_PA": 99.88,
+          "DAR_DR": 21.19,
+          "Gap_LSR_SVR": 32.62,
+          "ICSR_IA": 99.95,
+          "SVR": 67.26,
+          "VER": 90.12,
+          "count": 840
+        },
+        "step_wise": {
+          "ACSR_PA": 99.76,
+          "DAR_DR": 78.81,
+          "Gap_LSR_SVR": 85.36,
+          "ICSR_IA": 99.82,
+          "SVR": 14.4,
+          "VER": 54.64,
+          "count": 840
+        },
+        "vanilla_copilot": {
+          "ACSR_PA": 99.88,
+          "DAR_DR": 21.07,
+          "Gap_LSR_SVR": 49.88,
+          "ICSR_IA": 99.95,
+          "SVR": 50.0,
+          "VER": 74.76,
+          "count": 840
+        },
+        "zero_shot": {
+          "ACSR_PA": 95.24,
+          "DAR_DR": 89.29,
+          "Gap_LSR_SVR": 92.74,
+          "ICSR_IA": 95.54,
+          "SVR": 2.5,
+          "VER": 41.9,
+          "count": 840
+        }
+      }
+    },
+    "model_key": "qwen3_32b",
+    "model_label": "Qwen3-32B (32B Open-Source)",
+    "overall": {
+      "grouped": {
+        "ACSR_PA": 97.67,
+        "DAR_DR": 80.17,
+        "Gap_LSR_SVR": 85.92,
+        "ICSR_IA": 98.74,
+        "SVR": 11.75,
+        "VER": 53.92,
+        "count": 1200
+      },
+      "grouped_repair": {
+        "ACSR_PA": 98.5,
+        "DAR_DR": 65.17,
+        "Gap_LSR_SVR": 68.5,
+        "ICSR_IA": 99.45,
+        "SVR": 30.0,
+        "VER": 73.83,
+        "count": 1200
+      },
+      "scicopilot_ar_draft": {
+        "ACSR_PA": 99.92,
+        "DAR_DR": 15.58,
+        "Gap_LSR_SVR": 37.59,
+        "ICSR_IA": 99.97,
+        "SVR": 62.33,
+        "VER": 80.83,
+        "count": 1200
+      },
+      "scicopilot_full": {
+        "ACSR_PA": 99.83,
+        "DAR_DR": 13.92,
+        "Gap_LSR_SVR": 25.75,
+        "ICSR_IA": 99.91,
+        "SVR": 74.08,
+        "VER": 89.58,
+        "count": 1200
+      },
+      "scicopilot_gen_only": {
+        "ACSR_PA": 99.83,
+        "DAR_DR": 14.17,
+        "Gap_LSR_SVR": 33.75,
+        "ICSR_IA": 99.91,
+        "SVR": 66.08,
+        "VER": 83.92,
+        "count": 1200
+      },
+      "scicopilot_no_dlm": {
+        "ACSR_PA": 97.83,
+        "DAR_DR": 14.67,
+        "Gap_LSR_SVR": 46.0,
+        "ICSR_IA": 99.2,
+        "SVR": 51.83,
+        "VER": 71.17,
+        "count": 1200
+      },
+      "scicopilot_no_gate": {
+        "ACSR_PA": 99.83,
+        "DAR_DR": 16.5,
+        "Gap_LSR_SVR": 38.66,
+        "ICSR_IA": 99.91,
+        "SVR": 61.17,
+        "VER": 81.67,
+        "count": 1200
+      },
+      "step_wise": {
+        "ACSR_PA": 97.58,
+        "DAR_DR": 81.83,
+        "Gap_LSR_SVR": 86.33,
+        "ICSR_IA": 99.05,
+        "SVR": 11.25,
+        "VER": 51.08,
+        "count": 1200
+      },
+      "vanilla_copilot": {
+        "ACSR_PA": 98.92,
+        "DAR_DR": 17.0,
+        "Gap_LSR_SVR": 50.0,
+        "ICSR_IA": 99.6,
+        "SVR": 48.92,
+        "VER": 70.75,
+        "count": 1200
+      },
+      "zero_shot": {
+        "ACSR_PA": 92.17,
+        "DAR_DR": 90.42,
+        "Gap_LSR_SVR": 90.34,
+        "ICSR_IA": 94.22,
+        "SVR": 1.83,
+        "VER": 40.5,
+        "count": 1200
+      }
+    },
+    "stage_breakdown": {
+      "sci_agent": {
+        "grouped": {
+          "2": {
+            "ACSR_PA": 94.29,
+            "DAR_DR": 93.33,
+            "Gap_LSR_SVR": 91.43,
+            "ICSR_IA": 96.19,
+            "SVR": 2.86,
+            "VER": 40.95,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 94.67,
+            "DAR_DR": 89.33,
+            "Gap_LSR_SVR": 91.34,
+            "ICSR_IA": 97.78,
+            "SVR": 3.33,
+            "VER": 44.67,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 92.38,
+            "DAR_DR": 89.52,
+            "Gap_LSR_SVR": 91.43,
+            "ICSR_IA": 98.1,
+            "SVR": 0.95,
+            "VER": 34.29,
+            "count": 105
+          }
+        },
+        "grouped_repair": {
+          "2": {
+            "ACSR_PA": 96.19,
+            "DAR_DR": 95.24,
+            "Gap_LSR_SVR": 93.33,
+            "ICSR_IA": 98.1,
+            "SVR": 2.86,
+            "VER": 47.62,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 96.0,
+            "DAR_DR": 81.33,
+            "Gap_LSR_SVR": 87.33,
+            "ICSR_IA": 98.67,
+            "SVR": 8.67,
+            "VER": 48.0,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 92.38,
+            "DAR_DR": 75.24,
+            "Gap_LSR_SVR": 83.81,
+            "ICSR_IA": 98.1,
+            "SVR": 8.57,
+            "VER": 40.0,
+            "count": 105
+          }
+        },
+        "scicopilot_ar_draft": {
+          "2": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 2.86,
+            "Gap_LSR_SVR": 40.0,
+            "ICSR_IA": 100.0,
+            "SVR": 60.0,
+            "VER": 68.57,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 9.33,
+            "Gap_LSR_SVR": 58.0,
+            "ICSR_IA": 100.0,
+            "SVR": 42.0,
+            "VER": 54.0,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 11.43,
+            "Gap_LSR_SVR": 62.86,
+            "ICSR_IA": 100.0,
+            "SVR": 37.14,
+            "VER": 56.19,
+            "count": 105
+          }
+        },
+        "scicopilot_full": {
+          "2": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 2.86,
+            "Gap_LSR_SVR": 34.29,
+            "ICSR_IA": 100.0,
+            "SVR": 65.71,
+            "VER": 79.05,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 2.67,
+            "Gap_LSR_SVR": 42.0,
+            "ICSR_IA": 100.0,
+            "SVR": 58.0,
+            "VER": 69.33,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 99.05,
+            "DAR_DR": 7.62,
+            "Gap_LSR_SVR": 50.48,
+            "ICSR_IA": 99.52,
+            "SVR": 48.57,
+            "VER": 67.62,
+            "count": 105
+          }
+        },
+        "scicopilot_gen_only": {
+          "2": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 2.86,
+            "Gap_LSR_SVR": 39.05,
+            "ICSR_IA": 100.0,
+            "SVR": 60.95,
+            "VER": 75.24,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 4.0,
+            "Gap_LSR_SVR": 51.33,
+            "ICSR_IA": 100.0,
+            "SVR": 48.67,
+            "VER": 60.67,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 99.05,
+            "DAR_DR": 10.48,
+            "Gap_LSR_SVR": 59.05,
+            "ICSR_IA": 99.52,
+            "SVR": 40.0,
+            "VER": 59.05,
+            "count": 105
+          }
+        },
+        "scicopilot_no_dlm": {
+          "2": {
+            "ACSR_PA": 98.1,
+            "DAR_DR": 3.81,
+            "Gap_LSR_SVR": 53.34,
+            "ICSR_IA": 99.05,
+            "SVR": 44.76,
+            "VER": 56.19,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 94.0,
+            "DAR_DR": 8.0,
+            "Gap_LSR_SVR": 58.0,
+            "ICSR_IA": 98.0,
+            "SVR": 36.0,
+            "VER": 49.33,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 86.67,
+            "DAR_DR": 12.38,
+            "Gap_LSR_SVR": 60.0,
+            "ICSR_IA": 96.67,
+            "SVR": 26.67,
+            "VER": 55.24,
+            "count": 105
+          }
+        },
+        "scicopilot_no_gate": {
+          "2": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 1.9,
+            "Gap_LSR_SVR": 46.67,
+            "ICSR_IA": 100.0,
+            "SVR": 53.33,
+            "VER": 65.71,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 4.0,
+            "Gap_LSR_SVR": 50.0,
+            "ICSR_IA": 100.0,
+            "SVR": 50.0,
+            "VER": 62.0,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 99.05,
+            "DAR_DR": 11.43,
+            "Gap_LSR_SVR": 62.86,
+            "ICSR_IA": 99.52,
+            "SVR": 36.19,
+            "VER": 58.1,
+            "count": 105
+          }
+        },
+        "step_wise": {
+          "2": {
+            "ACSR_PA": 98.1,
+            "DAR_DR": 96.19,
+            "Gap_LSR_SVR": 96.2,
+            "ICSR_IA": 99.05,
+            "SVR": 1.9,
+            "VER": 42.86,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 91.33,
+            "DAR_DR": 88.67,
+            "Gap_LSR_SVR": 85.33,
+            "ICSR_IA": 97.11,
+            "SVR": 6.0,
+            "VER": 45.33,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 88.57,
+            "DAR_DR": 81.9,
+            "Gap_LSR_SVR": 85.71,
+            "ICSR_IA": 97.14,
+            "SVR": 2.86,
+            "VER": 39.05,
+            "count": 105
+          }
+        },
+        "vanilla_copilot": {
+          "2": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 2.86,
+            "Gap_LSR_SVR": 44.76,
+            "ICSR_IA": 100.0,
+            "SVR": 55.24,
+            "VER": 65.71,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 98.0,
+            "DAR_DR": 8.67,
+            "Gap_LSR_SVR": 52.0,
+            "ICSR_IA": 99.33,
+            "SVR": 46.0,
+            "VER": 58.67,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 91.43,
+            "DAR_DR": 10.48,
+            "Gap_LSR_SVR": 53.33,
+            "ICSR_IA": 97.86,
+            "SVR": 38.1,
+            "VER": 60.95,
+            "count": 105
+          }
+        },
+        "zero_shot": {
+          "2": {
+            "ACSR_PA": 85.71,
+            "DAR_DR": 87.62,
+            "Gap_LSR_SVR": 84.76,
+            "ICSR_IA": 88.57,
+            "SVR": 0.95,
+            "VER": 34.29,
+            "count": 105
+          },
+          "3": {
+            "ACSR_PA": 86.0,
+            "DAR_DR": 94.67,
+            "Gap_LSR_SVR": 86.0,
+            "ICSR_IA": 91.33,
+            "SVR": 0.0,
+            "VER": 42.67,
+            "count": 150
+          },
+          "4": {
+            "ACSR_PA": 82.86,
+            "DAR_DR": 96.19,
+            "Gap_LSR_SVR": 82.86,
+            "ICSR_IA": 93.33,
+            "SVR": 0.0,
+            "VER": 32.38,
+            "count": 105
+          }
+        }
+      },
+      "sci_exp": {
+        "grouped": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 75.0,
+            "Gap_LSR_SVR": 75.0,
+            "ICSR_IA": 100.0,
+            "SVR": 25.0,
+            "VER": 78.33,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 98.89,
+            "DAR_DR": 78.89,
+            "Gap_LSR_SVR": 85.19,
+            "ICSR_IA": 98.89,
+            "SVR": 13.7,
+            "VER": 65.19,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 99.65,
+            "DAR_DR": 74.04,
+            "Gap_LSR_SVR": 83.16,
+            "ICSR_IA": 99.65,
+            "SVR": 16.49,
+            "VER": 57.19,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 98.79,
+            "DAR_DR": 73.94,
+            "Gap_LSR_SVR": 87.88,
+            "ICSR_IA": 99.09,
+            "SVR": 10.91,
+            "VER": 41.21,
+            "count": 165
+          }
+        },
+        "grouped_repair": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 70.83,
+            "Gap_LSR_SVR": 70.83,
+            "ICSR_IA": 100.0,
+            "SVR": 29.17,
+            "VER": 86.67,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 66.3,
+            "Gap_LSR_SVR": 67.41,
+            "ICSR_IA": 100.0,
+            "SVR": 32.59,
+            "VER": 83.33,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 48.77,
+            "Gap_LSR_SVR": 51.23,
+            "ICSR_IA": 100.0,
+            "SVR": 48.77,
+            "VER": 91.23,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 47.27,
+            "Gap_LSR_SVR": 55.76,
+            "ICSR_IA": 100.0,
+            "SVR": 44.24,
+            "VER": 80.61,
+            "count": 165
+          }
+        },
+        "scicopilot_ar_draft": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 18.33,
+            "Gap_LSR_SVR": 19.17,
+            "ICSR_IA": 100.0,
+            "SVR": 80.83,
+            "VER": 99.17,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 27.41,
+            "Gap_LSR_SVR": 50.37,
+            "ICSR_IA": 100.0,
+            "SVR": 49.63,
+            "VER": 77.78,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 99.65,
+            "DAR_DR": 16.49,
+            "Gap_LSR_SVR": 22.46,
+            "ICSR_IA": 99.88,
+            "SVR": 77.19,
+            "VER": 96.49,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 9.09,
+            "Gap_LSR_SVR": 20.0,
+            "ICSR_IA": 100.0,
+            "SVR": 80.0,
+            "VER": 93.33,
+            "count": 165
+          }
+        },
+        "scicopilot_full": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 18.33,
+            "Gap_LSR_SVR": 18.33,
+            "ICSR_IA": 100.0,
+            "SVR": 81.67,
+            "VER": 97.5,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 27.04,
+            "Gap_LSR_SVR": 27.78,
+            "ICSR_IA": 100.0,
+            "SVR": 72.22,
+            "VER": 95.19,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 99.65,
+            "DAR_DR": 15.09,
+            "Gap_LSR_SVR": 15.44,
+            "ICSR_IA": 99.88,
+            "SVR": 84.21,
+            "VER": 97.54,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 8.48,
+            "Gap_LSR_SVR": 9.7,
+            "ICSR_IA": 100.0,
+            "SVR": 90.3,
+            "VER": 100.0,
+            "count": 165
+          }
+        },
+        "scicopilot_gen_only": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 18.33,
+            "Gap_LSR_SVR": 18.33,
+            "ICSR_IA": 100.0,
+            "SVR": 81.67,
+            "VER": 99.17,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 27.04,
+            "Gap_LSR_SVR": 40.37,
+            "ICSR_IA": 100.0,
+            "SVR": 59.63,
+            "VER": 82.59,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 99.65,
+            "DAR_DR": 15.09,
+            "Gap_LSR_SVR": 19.3,
+            "ICSR_IA": 99.88,
+            "SVR": 80.35,
+            "VER": 96.14,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 7.27,
+            "Gap_LSR_SVR": 23.64,
+            "ICSR_IA": 100.0,
+            "SVR": 76.36,
+            "VER": 96.36,
+            "count": 165
+          }
+        },
+        "scicopilot_no_dlm": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 18.33,
+            "Gap_LSR_SVR": 18.33,
+            "ICSR_IA": 100.0,
+            "SVR": 81.67,
+            "VER": 100.0,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 26.67,
+            "Gap_LSR_SVR": 41.48,
+            "ICSR_IA": 100.0,
+            "SVR": 58.52,
+            "VER": 84.81,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 99.65,
+            "DAR_DR": 14.39,
+            "Gap_LSR_SVR": 44.91,
+            "ICSR_IA": 99.88,
+            "SVR": 54.74,
+            "VER": 72.28,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 7.27,
+            "Gap_LSR_SVR": 50.91,
+            "ICSR_IA": 100.0,
+            "SVR": 49.09,
+            "VER": 65.45,
+            "count": 165
+          }
+        },
+        "scicopilot_no_gate": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 19.17,
+            "Gap_LSR_SVR": 19.17,
+            "ICSR_IA": 100.0,
+            "SVR": 80.83,
+            "VER": 100.0,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 34.44,
+            "Gap_LSR_SVR": 49.63,
+            "ICSR_IA": 100.0,
+            "SVR": 50.37,
+            "VER": 81.48,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 99.65,
+            "DAR_DR": 17.19,
+            "Gap_LSR_SVR": 24.21,
+            "ICSR_IA": 99.88,
+            "SVR": 75.44,
+            "VER": 92.28,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 7.88,
+            "Gap_LSR_SVR": 29.09,
+            "ICSR_IA": 100.0,
+            "SVR": 70.91,
+            "VER": 93.33,
+            "count": 165
+          }
+        },
+        "step_wise": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 88.33,
+            "Gap_LSR_SVR": 88.33,
+            "ICSR_IA": 100.0,
+            "SVR": 11.67,
+            "VER": 71.67,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 99.63,
+            "DAR_DR": 78.52,
+            "Gap_LSR_SVR": 85.93,
+            "ICSR_IA": 99.81,
+            "SVR": 13.7,
+            "VER": 63.33,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 65.96,
+            "Gap_LSR_SVR": 76.49,
+            "ICSR_IA": 100.0,
+            "SVR": 23.51,
+            "VER": 57.89,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 99.39,
+            "DAR_DR": 94.55,
+            "Gap_LSR_SVR": 97.57,
+            "ICSR_IA": 99.55,
+            "SVR": 1.82,
+            "VER": 22.42,
+            "count": 165
+          }
+        },
+        "vanilla_copilot": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 20.83,
+            "Gap_LSR_SVR": 20.83,
+            "ICSR_IA": 100.0,
+            "SVR": 79.17,
+            "VER": 98.33,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 32.96,
+            "Gap_LSR_SVR": 57.04,
+            "ICSR_IA": 100.0,
+            "SVR": 42.96,
+            "VER": 74.44,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 99.65,
+            "DAR_DR": 17.54,
+            "Gap_LSR_SVR": 50.18,
+            "ICSR_IA": 99.88,
+            "SVR": 49.47,
+            "VER": 70.18,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 7.88,
+            "Gap_LSR_SVR": 58.79,
+            "ICSR_IA": 100.0,
+            "SVR": 41.21,
+            "VER": 66.06,
+            "count": 165
+          }
+        },
+        "zero_shot": {
+          "1": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 95.0,
+            "Gap_LSR_SVR": 95.83,
+            "ICSR_IA": 100.0,
+            "SVR": 4.17,
+            "VER": 49.17,
+            "count": 120
+          },
+          "2": {
+            "ACSR_PA": 93.7,
+            "DAR_DR": 88.15,
+            "Gap_LSR_SVR": 90.74,
+            "ICSR_IA": 94.44,
+            "SVR": 2.96,
+            "VER": 44.07,
+            "count": 270
+          },
+          "3": {
+            "ACSR_PA": 91.93,
+            "DAR_DR": 82.46,
+            "Gap_LSR_SVR": 89.82,
+            "ICSR_IA": 92.16,
+            "SVR": 2.11,
+            "VER": 42.46,
+            "count": 285
+          },
+          "4": {
+            "ACSR_PA": 100.0,
+            "DAR_DR": 98.79,
+            "Gap_LSR_SVR": 98.79,
+            "ICSR_IA": 100.0,
+            "SVR": 1.21,
+            "VER": 32.12,
+            "count": 165
+          }
+        }
+      }
+    }
+  }
+}

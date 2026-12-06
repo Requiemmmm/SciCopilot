@@ -1,0 +1,7715 @@
+{
+  "sci_exp_001__cfg0": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.114703
+    },
+    "task_number": 1
+  },
+  "sci_exp_001__cfg1": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.00015
+    },
+    "task_number": 1
+  },
+  "sci_exp_001__cfg2": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.00015
+    },
+    "task_number": 1
+  },
+  "sci_exp_002__cfg0": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.102998
+    },
+    "task_number": 1
+  },
+  "sci_exp_002__cfg1": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.0
+    },
+    "task_number": 1
+  },
+  "sci_exp_002__cfg2": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.0
+    },
+    "task_number": 1
+  },
+  "sci_exp_003__cfg0": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.260367
+    },
+    "task_number": 1
+  },
+  "sci_exp_003__cfg1": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 2e-06
+    },
+    "task_number": 1
+  },
+  "sci_exp_003__cfg2": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 2e-06
+    },
+    "task_number": 1
+  },
+  "sci_exp_004__cfg0": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 1e-05
+    },
+    "task_number": 1
+  },
+  "sci_exp_004__cfg1": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 3.5e-05
+    },
+    "task_number": 1
+  },
+  "sci_exp_004__cfg2": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 3.5e-05
+    },
+    "task_number": 1
+  },
+  "sci_exp_005__cfg0": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.000105
+    },
+    "task_number": 1
+  },
+  "sci_exp_005__cfg1": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.114703
+    },
+    "task_number": 1
+  },
+  "sci_exp_005__cfg2": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.000105
+    },
+    "task_number": 1
+  },
+  "sci_exp_006__cfg0": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 1e-06
+    },
+    "task_number": 1
+  },
+  "sci_exp_006__cfg1": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.0
+    },
+    "task_number": 1
+  },
+  "sci_exp_006__cfg2": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.102998
+    },
+    "task_number": 1
+  },
+  "sci_exp_007__cfg0": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.260367
+    },
+    "task_number": 1
+  },
+  "sci_exp_007__cfg1": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 1e-06
+    },
+    "task_number": 1
+  },
+  "sci_exp_007__cfg2": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 1e-06
+    },
+    "task_number": 1
+  },
+  "sci_exp_008__cfg0": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 3.5e-05
+    },
+    "task_number": 1
+  },
+  "sci_exp_008__cfg1": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 1e-05
+    },
+    "task_number": 1
+  },
+  "sci_exp_008__cfg2": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 3.5e-05
+    },
+    "task_number": 1
+  },
+  "sci_exp_009__cfg0": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.00015
+    },
+    "task_number": 1
+  },
+  "sci_exp_009__cfg1": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.000105
+    },
+    "task_number": 1
+  },
+  "sci_exp_009__cfg2": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.114703
+    },
+    "task_number": 1
+  },
+  "sci_exp_010__cfg0": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.102998
+    },
+    "task_number": 1
+  },
+  "sci_exp_010__cfg1": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 1e-06
+    },
+    "task_number": 1
+  },
+  "sci_exp_010__cfg2": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.102998
+    },
+    "task_number": 1
+  },
+  "sci_exp_011__cfg0": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 2e-06
+    },
+    "task_number": 1
+  },
+  "sci_exp_011__cfg1": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 2e-06
+    },
+    "task_number": 1
+  },
+  "sci_exp_011__cfg2": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 1e-06
+    },
+    "task_number": 1
+  },
+  "sci_exp_012__cfg0": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.099258
+    },
+    "task_number": 1
+  },
+  "sci_exp_012__cfg1": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 1e-05
+    },
+    "task_number": 1
+  },
+  "sci_exp_012__cfg2": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 1e-05
+    },
+    "task_number": 1
+  },
+  "sci_exp_013__cfg0": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.00015
+    },
+    "task_number": 1
+  },
+  "sci_exp_013__cfg1": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.000105
+    },
+    "task_number": 1
+  },
+  "sci_exp_013__cfg2": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.000105
+    },
+    "task_number": 1
+  },
+  "sci_exp_014__cfg0": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.0
+    },
+    "task_number": 1
+  },
+  "sci_exp_014__cfg1": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.102998
+    },
+    "task_number": 1
+  },
+  "sci_exp_014__cfg2": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.0
+    },
+    "task_number": 1
+  },
+  "sci_exp_015__cfg0": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 1e-06
+    },
+    "task_number": 1
+  },
+  "sci_exp_015__cfg1": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.260367
+    },
+    "task_number": 1
+  },
+  "sci_exp_015__cfg2": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 1e-06
+    },
+    "task_number": 1
+  },
+  "sci_exp_016__cfg0": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 1e-05
+    },
+    "task_number": 1
+  },
+  "sci_exp_016__cfg1": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.099258
+    },
+    "task_number": 1
+  },
+  "sci_exp_016__cfg2": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 3.5e-05
+    },
+    "task_number": 1
+  },
+  "sci_exp_017__cfg0": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.000105
+    },
+    "task_number": 1
+  },
+  "sci_exp_017__cfg1": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.114703
+    },
+    "task_number": 1
+  },
+  "sci_exp_017__cfg2": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.114703
+    },
+    "task_number": 1
+  },
+  "sci_exp_018__cfg0": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.102998
+    },
+    "task_number": 1
+  },
+  "sci_exp_018__cfg1": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.102998
+    },
+    "task_number": 1
+  },
+  "sci_exp_018__cfg2": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 1e-06
+    },
+    "task_number": 1
+  },
+  "sci_exp_019__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.962751,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_019__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.962751,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_019__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.962751,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_020__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.969975,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_020__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.969975,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_020__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.969975,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_021__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.972846,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_021__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.972846,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_021__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.972846,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_022__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.953979,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_022__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.953979,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_022__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.953979,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_023__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979458,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_023__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979458,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_023__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979458,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_024__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.982157,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_024__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.982157,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_024__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.982157,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_025__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976643,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_025__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976643,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_025__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976643,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_026__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.972821,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_026__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.972821,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_026__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.972821,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_027__cfg0": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.960509,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_027__cfg1": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.960509,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_027__cfg2": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.960509,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_028__cfg0": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.980512,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_028__cfg1": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.980512,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_028__cfg2": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.980512,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_029__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976974,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_029__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976974,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_029__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976974,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_030__cfg0": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.963902,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_030__cfg1": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.963902,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_030__cfg2": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.963902,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_031__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.967468,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_031__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.962751,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_031__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.967468,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_032__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.966906,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_032__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.966906,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_032__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.974558,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_033__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.968304,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_033__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.965785,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_033__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.965785,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_034__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.958487,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_034__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.953423,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_034__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.958487,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_035__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.981557,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_035__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.981557,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_035__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.981557,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_036__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.98011,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_036__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.98011,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_036__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.98011,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_037__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976996,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_037__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979118,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_037__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976996,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_038__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.972461,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_038__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.9742,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_038__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.9742,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_039__cfg0": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.962429,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_039__cfg1": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.958612,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_039__cfg2": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.958612,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_040__cfg0": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979742,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_040__cfg1": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.980545,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_040__cfg2": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.980545,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_041__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977365,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_041__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977365,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_041__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979262,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_042__cfg0": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.963902,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_042__cfg1": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.97416,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_042__cfg2": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.97416,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_043__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.967468,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_043__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.962751,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_043__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.967468,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_044__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.966906,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_044__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.96799,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_044__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.974558,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_045__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.968304,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_045__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.968304,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_045__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.968304,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_046__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.958487,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_046__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.958487,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_046__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.958487,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_047__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979819,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_047__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.981557,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_047__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.978743,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_048__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.97939,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_048__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.97939,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_048__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.98011,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_049__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979118,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_049__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979118,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_049__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.975246,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_050__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.9742,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_050__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.974197,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_050__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.974197,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_051__cfg0": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.962429,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_051__cfg1": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.958612,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_051__cfg2": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.957094,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_052__cfg0": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979362,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_052__cfg1": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979362,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_052__cfg2": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979362,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_053__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.983526,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_053__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979262,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_053__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979262,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_054__cfg0": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.97416,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_054__cfg1": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.97416,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_054__cfg2": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.97416,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_055__cfg0": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.000105
+    },
+    "task_number": 2
+  },
+  "sci_exp_055__cfg1": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 1e-06,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.000105
+    },
+    "task_number": 2
+  },
+  "sci_exp_055__cfg2": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 1.0,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.114703
+    },
+    "task_number": 2
+  },
+  "sci_exp_056__cfg0": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.106577,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.102998
+    },
+    "task_number": 2
+  },
+  "sci_exp_056__cfg1": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.106577,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.102998
+    },
+    "task_number": 2
+  },
+  "sci_exp_056__cfg2": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.0
+    },
+    "task_number": 2
+  },
+  "sci_exp_057__cfg0": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 6e-06,
+      "num_significant_005": 4,
+      "primary_pvalue": 2e-06
+    },
+    "task_number": 2
+  },
+  "sci_exp_057__cfg1": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 6e-06,
+      "num_significant_005": 4,
+      "primary_pvalue": 2e-06
+    },
+    "task_number": 2
+  },
+  "sci_exp_057__cfg2": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.188276,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.260367
+    },
+    "task_number": 2
+  },
+  "sci_exp_058__cfg0": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 1e-05
+    },
+    "task_number": 2
+  },
+  "sci_exp_058__cfg1": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.381297,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.099258
+    },
+    "task_number": 2
+  },
+  "sci_exp_058__cfg2": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 1e-05
+    },
+    "task_number": 2
+  },
+  "sci_exp_059__cfg0": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.000105
+    },
+    "task_number": 2
+  },
+  "sci_exp_059__cfg1": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 1.0,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.114703
+    },
+    "task_number": 2
+  },
+  "sci_exp_059__cfg2": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.946912,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.114703
+    },
+    "task_number": 2
+  },
+  "sci_exp_060__cfg0": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.106577,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.102998
+    },
+    "task_number": 2
+  },
+  "sci_exp_060__cfg1": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.0
+    },
+    "task_number": 2
+  },
+  "sci_exp_060__cfg2": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.0
+    },
+    "task_number": 2
+  },
+  "sci_exp_061__cfg0": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 3e-06,
+      "num_significant_005": 4,
+      "primary_pvalue": 2e-06
+    },
+    "task_number": 2
+  },
+  "sci_exp_061__cfg1": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 3e-06,
+      "num_significant_005": 3,
+      "primary_pvalue": 2e-06
+    },
+    "task_number": 2
+  },
+  "sci_exp_061__cfg2": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 1e-06,
+      "num_significant_005": 3,
+      "primary_pvalue": 1e-06
+    },
+    "task_number": 2
+  },
+  "sci_exp_062__cfg0": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 3.5e-05
+    },
+    "task_number": 2
+  },
+  "sci_exp_062__cfg1": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 1e-05
+    },
+    "task_number": 2
+  },
+  "sci_exp_062__cfg2": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 1e-05
+    },
+    "task_number": 2
+  },
+  "sci_exp_063__cfg0": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 1.0,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.114703
+    },
+    "task_number": 2
+  },
+  "sci_exp_063__cfg1": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 1.0,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.114703
+    },
+    "task_number": 2
+  },
+  "sci_exp_063__cfg2": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 1e-06,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.00015
+    },
+    "task_number": 2
+  },
+  "sci_exp_064__cfg0": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 1e-06
+    },
+    "task_number": 2
+  },
+  "sci_exp_064__cfg1": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 1e-06
+    },
+    "task_number": 2
+  },
+  "sci_exp_064__cfg2": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.106577,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.102998
+    },
+    "task_number": 2
+  },
+  "sci_exp_065__cfg0": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 1e-06,
+      "num_significant_005": 3,
+      "primary_pvalue": 1e-06
+    },
+    "task_number": 2
+  },
+  "sci_exp_065__cfg1": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 1e-06,
+      "num_significant_005": 4,
+      "primary_pvalue": 1e-06
+    },
+    "task_number": 2
+  },
+  "sci_exp_065__cfg2": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.130226,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.260367
+    },
+    "task_number": 2
+  },
+  "sci_exp_066__cfg0": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.155631,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.099258
+    },
+    "task_number": 2
+  },
+  "sci_exp_066__cfg1": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 1e-05
+    },
+    "task_number": 2
+  },
+  "sci_exp_066__cfg2": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 1e-05
+    },
+    "task_number": 2
+  },
+  "sci_exp_067__cfg0": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.000105
+    },
+    "task_number": 2
+  },
+  "sci_exp_067__cfg1": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 4e-06,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.00015
+    },
+    "task_number": 2
+  },
+  "sci_exp_067__cfg2": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 1e-06,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.00015
+    },
+    "task_number": 2
+  },
+  "sci_exp_068__cfg0": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.106577,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.102998
+    },
+    "task_number": 2
+  },
+  "sci_exp_068__cfg1": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.106577,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.102998
+    },
+    "task_number": 2
+  },
+  "sci_exp_068__cfg2": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.0
+    },
+    "task_number": 2
+  },
+  "sci_exp_069__cfg0": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 6e-06,
+      "num_significant_005": 4,
+      "primary_pvalue": 2e-06
+    },
+    "task_number": 2
+  },
+  "sci_exp_069__cfg1": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 6e-06,
+      "num_significant_005": 4,
+      "primary_pvalue": 2e-06
+    },
+    "task_number": 2
+  },
+  "sci_exp_069__cfg2": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 1e-06,
+      "num_significant_005": 3,
+      "primary_pvalue": 1e-06
+    },
+    "task_number": 2
+  },
+  "sci_exp_070__cfg0": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.381297,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.099258
+    },
+    "task_number": 2
+  },
+  "sci_exp_070__cfg1": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 3.5e-05
+    },
+    "task_number": 2
+  },
+  "sci_exp_070__cfg2": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 1e-05
+    },
+    "task_number": 2
+  },
+  "sci_exp_071__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.964885,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_071__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.9628,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_071__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.965926,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_072__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.972553,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_072__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.978711,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_072__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.975591,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_073__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.970337,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_073__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.974365,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_073__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.970337,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_074__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.961046,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_074__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.963568,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_074__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.963568,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_075__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979799,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_075__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979799,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_075__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977691,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_076__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.983586,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_076__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.983202,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_076__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.983586,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_077__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976286,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_077__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976286,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_077__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.975938,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_078__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.964107,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_078__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.971072,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_078__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.971072,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_079__cfg0": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.957853,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_079__cfg1": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.958991,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_079__cfg2": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.958991,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_080__cfg0": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.97204,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_080__cfg1": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.97204,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_080__cfg2": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979753,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_081__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977365,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_081__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977353,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_081__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977365,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_082__cfg0": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.967262,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_082__cfg1": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.964628,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_082__cfg2": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.964628,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_083__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.9628,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_083__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.965926,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_083__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.965926,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_084__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.978711,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_084__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.978711,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_084__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.975591,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_085__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.970337,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_085__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.974365,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_085__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.96582,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_086__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.963568,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_086__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.963737,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_086__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.963568,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_087__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977691,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_087__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979799,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_087__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979799,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_088__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.982785,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_088__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.983202,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_088__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.983202,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_089__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976286,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_089__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.975938,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_089__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.975938,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_090__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.972456,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_090__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.972456,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_090__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.964107,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_091__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.9649,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_091__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.967906,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_091__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.967906,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_092__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.98177,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_092__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.972553,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_092__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.98177,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_093__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.973864,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_093__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.964779,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_093__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.964288,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_094__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.968711,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_094__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.955934,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_094__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.959518,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_095__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.981571,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_095__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.981571,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_095__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.981571,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_096__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979304,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_096__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.983234,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_096__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.982872,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_097__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.975581,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_097__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.975943,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_097__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.973865,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_098__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.965489,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_098__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.965489,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_098__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.975247,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_099__cfg0": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.958958,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_099__cfg1": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.955163,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_099__cfg2": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.957495,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_100__cfg0": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.980512,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_100__cfg1": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.982074,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_100__cfg2": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.980891,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_101__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976193,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_101__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.978503,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_101__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.983894,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_102__cfg0": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.974908,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_102__cfg1": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.974149,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_102__cfg2": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.974908,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_103__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.964885,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_103__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.9628,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_103__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.967044,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_104__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.968072,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_104__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.971561,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_104__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.98177,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_105__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.970333,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_105__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.970333,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_105__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.965794,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_106__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.957469,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_106__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.960487,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_106__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.968711,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_107__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977719,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_107__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977346,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_107__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.975968,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_108__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979304,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_108__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979036,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_108__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979775,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_109__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.978791,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_109__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.975243,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_109__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.973865,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_110__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.97525,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_110__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.968633,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_110__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.975252,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_111__cfg0": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.96129,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_111__cfg1": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.957495,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_111__cfg2": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.962808,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_112__cfg0": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.980891,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_112__cfg1": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.981315,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_112__cfg2": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.980512,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_113__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.983894,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_113__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.984273,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_113__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976952,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_114__cfg0": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.972988,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_114__cfg1": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.97416,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_114__cfg2": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.966157,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_115__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.963769,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_115__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.789071,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_115__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.073931,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_116__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.794906,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_116__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.079763,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_116__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.978275,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_117__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.824457,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_117__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.96751,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_117__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.969516,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_118__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.079938,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_118__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.084596,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_118__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.960877,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_119__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.823635,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_119__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.060327,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_119__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.0586,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_120__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.981452,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_120__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.828867,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_120__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.829439,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_121__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976682,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_121__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.851233,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_121__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.060839,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_122__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.825683,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_122__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.97952,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_122__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.841895,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_123__cfg0": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.073568,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_123__cfg1": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.797391,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_123__cfg2": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.079139,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_124__cfg0": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.863943,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_124__cfg1": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.963491,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_124__cfg2": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.05655,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_125__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.962309,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_125__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.966464,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_125__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.972422,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_126__cfg0": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.803913,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_126__cfg1": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.063594,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_126__cfg2": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.961276,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_127__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.961819,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_127__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.963769,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_127__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.073931,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_128__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.079763,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_128__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.97628,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_128__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.978275,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_129__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.069843,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_129__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.824457,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_129__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.853279,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_130__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.739877,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_130__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.739877,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_130__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.079938,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_131__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.060327,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_131__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.823259,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_131__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.060327,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_132__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.981452,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_132__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.828867,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_132__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.055003,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_133__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.066285,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_133__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976682,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_133__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.063895,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_134__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976553,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_134__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.841895,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_134__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.841895,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_135__cfg0": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.782473,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_135__cfg1": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.073568,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_135__cfg2": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.079139,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_136__cfg0": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.054852,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_136__cfg1": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.97031,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_136__cfg2": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.836234,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_137__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.062846,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_137__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.966464,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_137__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.962309,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_138__cfg0": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.070855,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_138__cfg1": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.070855,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_138__cfg2": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.798279,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_139__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.964792,
+      "n_folds": 5,
+      "pvalue": 0.916563
+    },
+    "task_number": 3
+  },
+  "sci_exp_139__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.967468,
+      "n_folds": 5,
+      "pvalue": 0.3125
+    },
+    "task_number": 3
+  },
+  "sci_exp_139__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.962751,
+      "n_folds": 5,
+      "pvalue": 0.3125
+    },
+    "task_number": 3
+  },
+  "sci_exp_140__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.977627,
+      "n_folds": 5,
+      "pvalue": 0.381805
+    },
+    "task_number": 3
+  },
+  "sci_exp_140__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.970988,
+      "n_folds": 5,
+      "pvalue": 0.625
+    },
+    "task_number": 3
+  },
+  "sci_exp_140__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.967489,
+      "n_folds": 5,
+      "pvalue": 0.8527
+    },
+    "task_number": 3
+  },
+  "sci_exp_141__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.965785,
+      "n_folds": 5,
+      "pvalue": 0.621231
+    },
+    "task_number": 3
+  },
+  "sci_exp_141__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.972345,
+      "n_folds": 5,
+      "pvalue": 0.916308
+    },
+    "task_number": 3
+  },
+  "sci_exp_141__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.967302,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 3
+  },
+  "sci_exp_142__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.953979,
+      "n_folds": 5,
+      "pvalue": 0.625
+    },
+    "task_number": 3
+  },
+  "sci_exp_142__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.959504,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 3
+  },
+  "sci_exp_142__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.953979,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 3
+  },
+  "sci_exp_143__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.979819,
+      "n_folds": 5,
+      "pvalue": 0.875
+    },
+    "task_number": 3
+  },
+  "sci_exp_143__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.979819,
+      "n_folds": 5,
+      "pvalue": 0.875
+    },
+    "task_number": 3
+  },
+  "sci_exp_143__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.981557,
+      "n_folds": 5,
+      "pvalue": 0.25
+    },
+    "task_number": 3
+  },
+  "sci_exp_144__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.979768,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 3
+  },
+  "sci_exp_144__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.979397,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 3
+  },
+  "sci_exp_144__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.979397,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 3
+  },
+  "sci_exp_145__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.975598,
+      "n_folds": 5,
+      "pvalue": 0.690476
+    },
+    "task_number": 3
+  },
+  "sci_exp_145__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.979118,
+      "n_folds": 5,
+      "pvalue": 0.881307
+    },
+    "task_number": 3
+  },
+  "sci_exp_145__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.979118,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 3
+  },
+  "sci_exp_146__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.974902,
+      "n_folds": 5,
+      "pvalue": 0.84127
+    },
+    "task_number": 3
+  },
+  "sci_exp_146__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.974553,
+      "n_folds": 5,
+      "pvalue": 0.375
+    },
+    "task_number": 3
+  },
+  "sci_exp_146__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.974553,
+      "n_folds": 5,
+      "pvalue": 0.916563
+    },
+    "task_number": 3
+  },
+  "sci_exp_147__cfg0": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.958612,
+      "n_folds": 5,
+      "pvalue": 0.834035
+    },
+    "task_number": 3
+  },
+  "sci_exp_147__cfg1": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.958612,
+      "n_folds": 5,
+      "pvalue": 0.146815
+    },
+    "task_number": 3
+  },
+  "sci_exp_147__cfg2": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.957094,
+      "n_folds": 5,
+      "pvalue": 0.125
+    },
+    "task_number": 3
+  },
+  "sci_exp_148__cfg0": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.981695,
+      "n_folds": 5,
+      "pvalue": 0.406621
+    },
+    "task_number": 3
+  },
+  "sci_exp_148__cfg1": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.981695,
+      "n_folds": 5,
+      "pvalue": 0.600402
+    },
+    "task_number": 3
+  },
+  "sci_exp_148__cfg2": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.980512,
+      "n_folds": 5,
+      "pvalue": 0.3125
+    },
+    "task_number": 3
+  },
+  "sci_exp_149__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.976985,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 3
+  },
+  "sci_exp_149__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.976985,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 3
+  },
+  "sci_exp_149__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.983526,
+      "n_folds": 5,
+      "pvalue": 0.600402
+    },
+    "task_number": 3
+  },
+  "sci_exp_150__cfg0": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.97416,
+      "n_folds": 5,
+      "pvalue": 0.84127
+    },
+    "task_number": 3
+  },
+  "sci_exp_150__cfg1": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.963902,
+      "n_folds": 5,
+      "pvalue": 0.20245
+    },
+    "task_number": 3
+  },
+  "sci_exp_150__cfg2": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.97454,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 3
+  },
+  "sci_exp_151__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.96654,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_151__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.829075,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_151__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.96654,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_152__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.775719,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_152__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.825913,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_152__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.074842,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_153__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.969191,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_153__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.074362,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_153__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.073686,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_154__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.085277,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_154__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.961741,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_154__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.965323,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_155__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.814956,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_155__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.822859,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_155__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.81393,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_156__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.986693,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_156__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.982656,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_156__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.846898,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_157__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.065885,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_157__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.063809,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_157__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.062313,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_158__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.067567,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_158__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.97681,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_158__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.978685,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_159__cfg0": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.7875,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_159__cfg1": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.937492,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_159__cfg2": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.073628,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_160__cfg0": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.963514,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_160__cfg1": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.056494,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_160__cfg2": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.845079,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_161__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.057309,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_161__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.965118,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_161__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.832939,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_162__cfg0": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.064911,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_162__cfg1": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.960632,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_162__cfg2": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.064911,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_163__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.820661,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_163__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.96589,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_163__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.964732,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_164__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.074842,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_164__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.803195,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_164__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.982262,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_165__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.967521,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_165__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.96961,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_165__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.967521,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_166__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.965926,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 4
+  },
+  "sci_exp_166__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.967906,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 4
+  },
+  "sci_exp_166__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.967372,
+      "n_folds": 5,
+      "pvalue": 0.75
+    },
+    "task_number": 4
+  },
+  "sci_exp_167__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.978711,
+      "n_folds": 5,
+      "pvalue": 0.334706
+    },
+    "task_number": 4
+  },
+  "sci_exp_167__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.969024,
+      "n_folds": 5,
+      "pvalue": 0.613483
+    },
+    "task_number": 4
+  },
+  "sci_exp_167__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.973566,
+      "n_folds": 5,
+      "pvalue": 0.891197
+    },
+    "task_number": 4
+  },
+  "sci_exp_168__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.968821,
+      "n_folds": 5,
+      "pvalue": 0.584525
+    },
+    "task_number": 4
+  },
+  "sci_exp_168__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.968803,
+      "n_folds": 5,
+      "pvalue": 0.690476
+    },
+    "task_number": 4
+  },
+  "sci_exp_168__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.964278,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 4
+  },
+  "sci_exp_169__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.968711,
+      "n_folds": 5,
+      "pvalue": 0.916563
+    },
+    "task_number": 4
+  },
+  "sci_exp_169__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.958643,
+      "n_folds": 5,
+      "pvalue": 0.916563
+    },
+    "task_number": 4
+  },
+  "sci_exp_169__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.956479,
+      "n_folds": 5,
+      "pvalue": 0.256268
+    },
+    "task_number": 4
+  },
+  "sci_exp_170__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.981224,
+      "n_folds": 5,
+      "pvalue": 0.4375
+    },
+    "task_number": 4
+  },
+  "sci_exp_170__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.980857,
+      "n_folds": 5,
+      "pvalue": 0.155014
+    },
+    "task_number": 4
+  },
+  "sci_exp_170__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.981224,
+      "n_folds": 5,
+      "pvalue": 0.4375
+    },
+    "task_number": 4
+  },
+  "sci_exp_171__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.983234,
+      "n_folds": 5,
+      "pvalue": 0.720748
+    },
+    "task_number": 4
+  },
+  "sci_exp_171__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.983202,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 4
+  },
+  "sci_exp_171__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.980482,
+      "n_folds": 5,
+      "pvalue": 0.8125
+    },
+    "task_number": 4
+  },
+  "sci_exp_172__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.975243,
+      "n_folds": 5,
+      "pvalue": 0.420635
+    },
+    "task_number": 4
+  },
+  "sci_exp_172__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.973865,
+      "n_folds": 5,
+      "pvalue": 0.833534
+    },
+    "task_number": 4
+  },
+  "sci_exp_172__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.975943,
+      "n_folds": 5,
+      "pvalue": 0.777925
+    },
+    "task_number": 4
+  },
+  "sci_exp_173__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.974903,
+      "n_folds": 5,
+      "pvalue": 0.309524
+    },
+    "task_number": 4
+  },
+  "sci_exp_173__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.962008,
+      "n_folds": 5,
+      "pvalue": 0.625
+    },
+    "task_number": 4
+  },
+  "sci_exp_173__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.975241,
+      "n_folds": 5,
+      "pvalue": 0.13779
+    },
+    "task_number": 4
+  },
+  "sci_exp_174__cfg0": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.957116,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 4
+  },
+  "sci_exp_174__cfg1": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.956357,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 4
+  },
+  "sci_exp_174__cfg2": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.96129,
+      "n_folds": 5,
+      "pvalue": 0.625
+    },
+    "task_number": 4
+  },
+  "sci_exp_175__cfg0": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.980512,
+      "n_folds": 5,
+      "pvalue": 0.674236
+    },
+    "task_number": 4
+  },
+  "sci_exp_175__cfg1": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.97473,
+      "n_folds": 5,
+      "pvalue": 0.472043
+    },
+    "task_number": 4
+  },
+  "sci_exp_175__cfg2": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.974284,
+      "n_folds": 5,
+      "pvalue": 0.833534
+    },
+    "task_number": 4
+  },
+  "sci_exp_176__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.979653,
+      "n_folds": 5,
+      "pvalue": 0.84127
+    },
+    "task_number": 4
+  },
+  "sci_exp_176__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.977331,
+      "n_folds": 5,
+      "pvalue": 0.125
+    },
+    "task_number": 4
+  },
+  "sci_exp_176__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.978503,
+      "n_folds": 5,
+      "pvalue": 0.1875
+    },
+    "task_number": 4
+  },
+  "sci_exp_177__cfg0": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.977576,
+      "n_folds": 5,
+      "pvalue": 0.8125
+    },
+    "task_number": 4
+  },
+  "sci_exp_177__cfg1": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.974127,
+      "n_folds": 5,
+      "pvalue": 0.625
+    },
+    "task_number": 4
+  },
+  "sci_exp_177__cfg2": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.963512,
+      "n_folds": 5,
+      "pvalue": 0.49981
+    },
+    "task_number": 4
+  },
+  "sci_exp_178__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.965926,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 4
+  },
+  "sci_exp_178__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.965926,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 4
+  },
+  "sci_exp_178__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.968471,
+      "n_folds": 5,
+      "pvalue": 0.833534
+    },
+    "task_number": 4
+  },
+  "sci_exp_179__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.978711,
+      "n_folds": 5,
+      "pvalue": 0.334706
+    },
+    "task_number": 4
+  },
+  "sci_exp_179__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.981228,
+      "n_folds": 5,
+      "pvalue": 0.834035
+    },
+    "task_number": 4
+  },
+  "sci_exp_179__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.971561,
+      "n_folds": 5,
+      "pvalue": 0.823511
+    },
+    "task_number": 4
+  },
+  "sci_exp_180__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.968803,
+      "n_folds": 5,
+      "pvalue": 0.690476
+    },
+    "task_number": 4
+  },
+  "sci_exp_180__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.966299,
+      "n_folds": 5,
+      "pvalue": 0.5
+    },
+    "task_number": 4
+  },
+  "sci_exp_180__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.968803,
+      "n_folds": 5,
+      "pvalue": 0.625
+    },
+    "task_number": 4
+  },
+  "sci_exp_181__cfg0": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.0
+    },
+    "task_number": 1
+  },
+  "sci_exp_181__cfg1": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.102998
+    },
+    "task_number": 1
+  },
+  "sci_exp_181__cfg2": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.102998
+    },
+    "task_number": 1
+  },
+  "sci_exp_182__cfg0": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.260367
+    },
+    "task_number": 1
+  },
+  "sci_exp_182__cfg1": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 2e-06
+    },
+    "task_number": 1
+  },
+  "sci_exp_182__cfg2": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.260367
+    },
+    "task_number": 1
+  },
+  "sci_exp_183__cfg0": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.099258
+    },
+    "task_number": 1
+  },
+  "sci_exp_183__cfg1": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.099258
+    },
+    "task_number": 1
+  },
+  "sci_exp_183__cfg2": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.099258
+    },
+    "task_number": 1
+  },
+  "sci_exp_184__cfg0": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.00015
+    },
+    "task_number": 1
+  },
+  "sci_exp_184__cfg1": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.00015
+    },
+    "task_number": 1
+  },
+  "sci_exp_184__cfg2": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.000105
+    },
+    "task_number": 1
+  },
+  "sci_exp_185__cfg0": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 1e-06
+    },
+    "task_number": 1
+  },
+  "sci_exp_185__cfg1": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.102998
+    },
+    "task_number": 1
+  },
+  "sci_exp_185__cfg2": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.102998
+    },
+    "task_number": 1
+  },
+  "sci_exp_186__cfg0": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 2e-06
+    },
+    "task_number": 1
+  },
+  "sci_exp_186__cfg1": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 0.260367
+    },
+    "task_number": 1
+  },
+  "sci_exp_186__cfg2": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "primary_pvalue": 2e-06
+    },
+    "task_number": 1
+  },
+  "sci_exp_187__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.970988,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_187__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.970988,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_187__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.970988,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_188__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.978743,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_188__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.978743,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_188__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.978743,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_189__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.973168,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_189__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.973168,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_189__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.973168,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_190__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976985,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_190__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976985,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_190__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976985,
+      "n_folds": 5
+    },
+    "task_number": 1
+  },
+  "sci_exp_191__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.084324,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_191__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.960217,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_191__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.084324,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_192__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.981189,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_192__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.070501,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_192__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.827785,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_193__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.975936,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_193__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.082226,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_193__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.975936,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_194__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.729647,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_194__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.960401,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_194__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.729647,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_195__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.978221,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_195__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.823635,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_195__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.978221,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_196__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.828918,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_196__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.986159,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_196__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.054867,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_197__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.06934,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_197__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.06934,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_197__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.85941,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_198__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.063926,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_198__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976062,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_198__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.063926,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_199__cfg0": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.081158,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_199__cfg1": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.938281,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_199__cfg2": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.788247,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_200__cfg0": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.863943,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_200__cfg1": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.863943,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_200__cfg2": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.863943,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_201__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.794657,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_201__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.962309,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_201__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.794657,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_202__cfg0": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.071282,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_202__cfg1": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.94593,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_202__cfg2": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.94593,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_203__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.967316,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_203__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.967316,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_203__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.973856,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_204__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.961204,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_204__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.961204,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_204__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.959518,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_205__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977691,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_205__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977691,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_205__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977691,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_206__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.983248,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_206__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.983248,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_206__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.983915,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_207__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.975238,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_207__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.974174,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_207__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.975238,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_208__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.973155,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_208__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.973155,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_208__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.973155,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_209__cfg0": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.951703,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_209__cfg1": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.957473,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_209__cfg2": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.951703,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_210__cfg0": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.97319,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_210__cfg1": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.980512,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_210__cfg2": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.980891,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_211__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977353,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_211__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977365,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_211__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977365,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_212__cfg0": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.968021,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_212__cfg1": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.968021,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_212__cfg2": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.966503,
+      "n_folds": 5
+    },
+    "task_number": 2
+  },
+  "sci_exp_213__cfg0": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.000105
+    },
+    "task_number": 2
+  },
+  "sci_exp_213__cfg1": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 1e-06,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.00015
+    },
+    "task_number": 2
+  },
+  "sci_exp_213__cfg2": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.000105
+    },
+    "task_number": 2
+  },
+  "sci_exp_214__cfg0": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 1e-06
+    },
+    "task_number": 2
+  },
+  "sci_exp_214__cfg1": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.0
+    },
+    "task_number": 2
+  },
+  "sci_exp_214__cfg2": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.0
+    },
+    "task_number": 2
+  },
+  "sci_exp_215__cfg0": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.130226,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.260367
+    },
+    "task_number": 2
+  },
+  "sci_exp_215__cfg1": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.130226,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.260367
+    },
+    "task_number": 2
+  },
+  "sci_exp_215__cfg2": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 6e-06,
+      "num_significant_005": 4,
+      "primary_pvalue": 2e-06
+    },
+    "task_number": 2
+  },
+  "sci_exp_216__cfg0": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 1e-05
+    },
+    "task_number": 2
+  },
+  "sci_exp_216__cfg1": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 3.5e-05
+    },
+    "task_number": 2
+  },
+  "sci_exp_216__cfg2": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 3.5e-05
+    },
+    "task_number": 2
+  },
+  "sci_exp_217__cfg0": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.000105
+    },
+    "task_number": 2
+  },
+  "sci_exp_217__cfg1": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 3e-06,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.00015
+    },
+    "task_number": 2
+  },
+  "sci_exp_217__cfg2": {
+    "csv_name": "paired_ablation_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 1.0,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.114703
+    },
+    "task_number": 2
+  },
+  "sci_exp_218__cfg0": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 1e-06
+    },
+    "task_number": 2
+  },
+  "sci_exp_218__cfg1": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.127892,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.102998
+    },
+    "task_number": 2
+  },
+  "sci_exp_218__cfg2": {
+    "csv_name": "vision_backbone_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 0.0
+    },
+    "task_number": 2
+  },
+  "sci_exp_219__cfg0": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.271305,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.260367
+    },
+    "task_number": 2
+  },
+  "sci_exp_219__cfg1": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 3e-06,
+      "num_significant_005": 4,
+      "primary_pvalue": 2e-06
+    },
+    "task_number": 2
+  },
+  "sci_exp_219__cfg2": {
+    "csv_name": "rl_policy_returns.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 3e-06,
+      "num_significant_005": 3,
+      "primary_pvalue": 2e-06
+    },
+    "task_number": 2
+  },
+  "sci_exp_220__cfg0": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 3.5e-05
+    },
+    "task_number": 2
+  },
+  "sci_exp_220__cfg1": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.142662,
+      "num_significant_005": 0,
+      "primary_pvalue": 0.099258
+    },
+    "task_number": 2
+  },
+  "sci_exp_220__cfg2": {
+    "csv_name": "codegen_pass1_runs.csv",
+    "exp_kind": "stat_testing",
+    "expected_metrics": {
+      "min_adjusted_pvalue": 0.0,
+      "num_significant_005": 3,
+      "primary_pvalue": 3.5e-05
+    },
+    "task_number": 2
+  },
+  "sci_exp_221__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.080123,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_221__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.081679,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_221__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.798237,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_222__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.982196,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_222__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.981444,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_222__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.809507,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_223__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976454,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_223__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.093105,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_223__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.971565,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_224__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.752314,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_224__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.08734,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_224__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.752314,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_225__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.815134,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_225__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.84151,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_225__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.978337,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_226__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.830573,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_226__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.055053,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_226__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.061972,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_227__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.067644,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_227__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.842701,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_227__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.067644,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_228__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976729,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_228__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.826041,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_228__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.065094,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_229__cfg0": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.084238,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_229__cfg1": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.749526,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_229__cfg2": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.927738,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_230__cfg0": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.060681,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_230__cfg1": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.950424,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_230__cfg2": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.853126,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_231__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.962451,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_231__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.962593,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_231__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.059469,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_232__cfg0": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.769317,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_232__cfg1": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.946572,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_232__cfg2": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.769317,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_233__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.964792,
+      "n_folds": 5,
+      "pvalue": 0.5
+    },
+    "task_number": 3
+  },
+  "sci_exp_233__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.964792,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 3
+  },
+  "sci_exp_233__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.964792,
+      "n_folds": 5,
+      "pvalue": 0.5
+    },
+    "task_number": 3
+  },
+  "sci_exp_234__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.973034,
+      "n_folds": 5,
+      "pvalue": 0.600402
+    },
+    "task_number": 3
+  },
+  "sci_exp_234__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.968001,
+      "n_folds": 5,
+      "pvalue": 0.747152
+    },
+    "task_number": 3
+  },
+  "sci_exp_234__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.968001,
+      "n_folds": 5,
+      "pvalue": 0.753298
+    },
+    "task_number": 3
+  },
+  "sci_exp_235__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.972345,
+      "n_folds": 5,
+      "pvalue": 0.916308
+    },
+    "task_number": 3
+  },
+  "sci_exp_235__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.967802,
+      "n_folds": 5,
+      "pvalue": 0.998611
+    },
+    "task_number": 3
+  },
+  "sci_exp_235__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.965285,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 3
+  },
+  "sci_exp_236__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.95499,
+      "n_folds": 5,
+      "pvalue": 0.898927
+    },
+    "task_number": 3
+  },
+  "sci_exp_236__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.95499,
+      "n_folds": 5,
+      "pvalue": 0.625
+    },
+    "task_number": 3
+  },
+  "sci_exp_236__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.95499,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 3
+  },
+  "sci_exp_237__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.97947,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 3
+  },
+  "sci_exp_237__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.978743,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 3
+  },
+  "sci_exp_237__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.981915,
+      "n_folds": 5,
+      "pvalue": 0.023401
+    },
+    "task_number": 3
+  },
+  "sci_exp_238__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.98287,
+      "n_folds": 5,
+      "pvalue": 0.75
+    },
+    "task_number": 3
+  },
+  "sci_exp_238__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.98287,
+      "n_folds": 5,
+      "pvalue": 0.75
+    },
+    "task_number": 3
+  },
+  "sci_exp_238__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.979768,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 3
+  },
+  "sci_exp_239__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.979118,
+      "n_folds": 5,
+      "pvalue": 0.714551
+    },
+    "task_number": 3
+  },
+  "sci_exp_239__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.975241,
+      "n_folds": 5,
+      "pvalue": 0.690476
+    },
+    "task_number": 3
+  },
+  "sci_exp_239__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.975241,
+      "n_folds": 5,
+      "pvalue": 0.4375
+    },
+    "task_number": 3
+  },
+  "sci_exp_240__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.974553,
+      "n_folds": 5,
+      "pvalue": 0.375
+    },
+    "task_number": 3
+  },
+  "sci_exp_240__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.974553,
+      "n_folds": 5,
+      "pvalue": 0.244634
+    },
+    "task_number": 3
+  },
+  "sci_exp_240__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.972111,
+      "n_folds": 5,
+      "pvalue": 0.674236
+    },
+    "task_number": 3
+  },
+  "sci_exp_241__cfg0": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.962808,
+      "n_folds": 5,
+      "pvalue": 0.8125
+    },
+    "task_number": 3
+  },
+  "sci_exp_241__cfg1": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.962808,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 3
+  },
+  "sci_exp_241__cfg2": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.958612,
+      "n_folds": 5,
+      "pvalue": 0.260765
+    },
+    "task_number": 3
+  },
+  "sci_exp_242__cfg0": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.980501,
+      "n_folds": 5,
+      "pvalue": 0.3125
+    },
+    "task_number": 3
+  },
+  "sci_exp_242__cfg1": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.980501,
+      "n_folds": 5,
+      "pvalue": 0.3125
+    },
+    "task_number": 3
+  },
+  "sci_exp_242__cfg2": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.981695,
+      "n_folds": 5,
+      "pvalue": 0.600402
+    },
+    "task_number": 3
+  },
+  "sci_exp_243__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.983526,
+      "n_folds": 5,
+      "pvalue": 0.3125
+    },
+    "task_number": 3
+  },
+  "sci_exp_243__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.979653,
+      "n_folds": 5,
+      "pvalue": 0.600402
+    },
+    "task_number": 3
+  },
+  "sci_exp_243__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.983526,
+      "n_folds": 5,
+      "pvalue": 0.600402
+    },
+    "task_number": 3
+  },
+  "sci_exp_244__cfg0": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.97454,
+      "n_folds": 5,
+      "pvalue": 0.302228
+    },
+    "task_number": 3
+  },
+  "sci_exp_244__cfg1": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.963902,
+      "n_folds": 5,
+      "pvalue": 0.1875
+    },
+    "task_number": 3
+  },
+  "sci_exp_244__cfg2": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.97454,
+      "n_folds": 5,
+      "pvalue": 0.302228
+    },
+    "task_number": 3
+  },
+  "sci_exp_245__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.973064,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_245__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.971561,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_245__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.980747,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_246__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.969809,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_246__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.967827,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_246__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.963777,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_247__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.958,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_247__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.956984,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_247__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.956984,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_248__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977349,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_248__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977349,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_248__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.978373,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_249__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.980476,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_249__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979278,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_249__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.980018,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_250__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.97595,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_250__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979121,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_250__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.976996,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_251__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.966526,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_251__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.966526,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_251__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.961661,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_252__cfg0": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.962808,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_252__cfg1": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.959371,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_252__cfg2": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.955542,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_253__cfg0": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.974295,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_253__cfg1": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.97588,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_253__cfg2": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.971259,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_254__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977733,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_254__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.985032,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_254__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.983894,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_255__cfg0": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.974908,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_255__cfg1": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.972609,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_255__cfg2": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.977196,
+      "n_folds": 5
+    },
+    "task_number": 3
+  },
+  "sci_exp_256__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.964323,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_256__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.974516,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_256__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.771142,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_257__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.978294,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_257__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979684,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_257__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.979819,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_258__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.05442,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_258__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.838375,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_258__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.054506,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_259__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.974973,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_259__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.851233,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_259__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.065788,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_260__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.970234,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_260__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.970234,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_260__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.98034,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_261__cfg0": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.790355,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_261__cfg1": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.942222,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_261__cfg2": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.768642,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_262__cfg0": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.835877,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_262__cfg1": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.843924,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_262__cfg2": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.056029,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_263__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.843008,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_263__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.962451,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_263__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.970374,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_264__cfg0": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.951423,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_264__cfg1": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.785164,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_264__cfg2": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.801517,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_265__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.798751,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_265__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.076005,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_265__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.079805,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_266__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.843856,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_266__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.067889,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_266__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.063087,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_267__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.842887,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_267__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.071816,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_267__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.969891,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_268__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.090588,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_268__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.088254,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_268__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "cv_pipeline",
+    "expected_metrics": {
+      "mean_metric": 0.740863,
+      "n_folds": 5
+    },
+    "task_number": 4
+  },
+  "sci_exp_269__cfg0": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.96797,
+      "n_folds": 5,
+      "pvalue": 0.916563
+    },
+    "task_number": 4
+  },
+  "sci_exp_269__cfg1": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.964339,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 4
+  },
+  "sci_exp_269__cfg2": {
+    "csv_name": "sensor_drift_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.967906,
+      "n_folds": 5,
+      "pvalue": 0.328997
+    },
+    "task_number": 4
+  },
+  "sci_exp_270__cfg0": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.977699,
+      "n_folds": 5,
+      "pvalue": 0.420744
+    },
+    "task_number": 4
+  },
+  "sci_exp_270__cfg1": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.976103,
+      "n_folds": 5,
+      "pvalue": 0.396073
+    },
+    "task_number": 4
+  },
+  "sci_exp_270__cfg2": {
+    "csv_name": "gpu_telemetry_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.973555,
+      "n_folds": 5,
+      "pvalue": 0.4375
+    },
+    "task_number": 4
+  },
+  "sci_exp_271__cfg0": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.963283,
+      "n_folds": 5,
+      "pvalue": 0.25
+    },
+    "task_number": 4
+  },
+  "sci_exp_271__cfg1": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.969322,
+      "n_folds": 5,
+      "pvalue": 0.656496
+    },
+    "task_number": 4
+  },
+  "sci_exp_271__cfg2": {
+    "csv_name": "grid_load_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.964278,
+      "n_folds": 5,
+      "pvalue": 0.875
+    },
+    "task_number": 4
+  },
+  "sci_exp_272__cfg0": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.959648,
+      "n_folds": 5,
+      "pvalue": 0.75
+    },
+    "task_number": 4
+  },
+  "sci_exp_272__cfg1": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.956957,
+      "n_folds": 5,
+      "pvalue": 0.916563
+    },
+    "task_number": 4
+  },
+  "sci_exp_272__cfg2": {
+    "csv_name": "net_latency_ts.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.958676,
+      "n_folds": 5,
+      "pvalue": 0.426827
+    },
+    "task_number": 4
+  },
+  "sci_exp_273__cfg0": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.981581,
+      "n_folds": 5,
+      "pvalue": 0.284173
+    },
+    "task_number": 4
+  },
+  "sci_exp_273__cfg1": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.977341,
+      "n_folds": 5,
+      "pvalue": 0.75
+    },
+    "task_number": 4
+  },
+  "sci_exp_273__cfg2": {
+    "csv_name": "clinical_subject_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.980871,
+      "n_folds": 5,
+      "pvalue": 0.4375
+    },
+    "task_number": 4
+  },
+  "sci_exp_274__cfg0": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.980125,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 4
+  },
+  "sci_exp_274__cfg1": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.980461,
+      "n_folds": 5,
+      "pvalue": 0.875
+    },
+    "task_number": 4
+  },
+  "sci_exp_274__cfg2": {
+    "csv_name": "wearable_cohort_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.979775,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 4
+  },
+  "sci_exp_275__cfg0": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.975938,
+      "n_folds": 5,
+      "pvalue": 0.997668
+    },
+    "task_number": 4
+  },
+  "sci_exp_275__cfg1": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.974216,
+      "n_folds": 5,
+      "pvalue": 0.916563
+    },
+    "task_number": 4
+  },
+  "sci_exp_275__cfg2": {
+    "csv_name": "compiler_program_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.976289,
+      "n_folds": 5,
+      "pvalue": 0.467569
+    },
+    "task_number": 4
+  },
+  "sci_exp_276__cfg0": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.975594,
+      "n_folds": 5,
+      "pvalue": 0.1875
+    },
+    "task_number": 4
+  },
+  "sci_exp_276__cfg1": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.975594,
+      "n_folds": 5,
+      "pvalue": 0.100152
+    },
+    "task_number": 4
+  },
+  "sci_exp_276__cfg2": {
+    "csv_name": "materials_batch_groups.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.973163,
+      "n_folds": 5,
+      "pvalue": 0.125
+    },
+    "task_number": 4
+  },
+  "sci_exp_277__cfg0": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.957495,
+      "n_folds": 5,
+      "pvalue": 0.374403
+    },
+    "task_number": 4
+  },
+  "sci_exp_277__cfg1": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.954404,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 4
+  },
+  "sci_exp_277__cfg2": {
+    "csv_name": "imbalanced_defect_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.958958,
+      "n_folds": 5,
+      "pvalue": 1.0
+    },
+    "task_number": 4
+  },
+  "sci_exp_278__cfg0": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.980512,
+      "n_folds": 5,
+      "pvalue": 0.5
+    },
+    "task_number": 4
+  },
+  "sci_exp_278__cfg1": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.974284,
+      "n_folds": 5,
+      "pvalue": 0.765132
+    },
+    "task_number": 4
+  },
+  "sci_exp_278__cfg2": {
+    "csv_name": "intrusion_flow_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.97319,
+      "n_folds": 5,
+      "pvalue": 0.875
+    },
+    "task_number": 4
+  },
+  "sci_exp_279__cfg0": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.980412,
+      "n_folds": 5,
+      "pvalue": 0.5
+    },
+    "task_number": 4
+  },
+  "sci_exp_279__cfg1": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.977733,
+      "n_folds": 5,
+      "pvalue": 0.916563
+    },
+    "task_number": 4
+  },
+  "sci_exp_279__cfg2": {
+    "csv_name": "wafer_litho_bench.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.977331,
+      "n_folds": 5,
+      "pvalue": 0.375
+    },
+    "task_number": 4
+  },
+  "sci_exp_280__cfg0": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.974919,
+      "n_folds": 5,
+      "pvalue": 0.690476
+    },
+    "task_number": 4
+  },
+  "sci_exp_280__cfg1": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.974149,
+      "n_folds": 5,
+      "pvalue": 0.84127
+    },
+    "task_number": 4
+  },
+  "sci_exp_280__cfg2": {
+    "csv_name": "llm_hallucination_probe.csv",
+    "exp_kind": "hybrid_cv_stat",
+    "expected_metrics": {
+      "mean_metric": 0.974908,
+      "n_folds": 5,
+      "pvalue": 0.735712
+    },
+    "task_number": 4
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "Statistical Significance Protocol": {
+    "BootstrapCI": "Paired Bootstrap Confidence Interval",
+    "WilcoxonHolm": "Wilcoxon Signed-Rank Test with Holm-Bonferroni",
+    "McNemarTest": "McNemar Exact Contingency Test"
+  },
+  "Ablation & Control Protocol": {
+    "LeaveOneOut": "Leave-One-Module-Out Ablation",
+    "ComputeMatched": "FLOPs-Matched Iso-Compute Baseline",
+    "SeedSensitivity": "Multi-Seed Variance Decomposition"
+  },
+  "Efficiency Profiling Standard": {
+    "CUDAEvents": "PyTorch CUDA Event Wall-Clock Profiling",
+    "PeakVRAM": "Peak GPU Memory Footprint Audit",
+    "ThroughputTokens": "Token-per-Second Pareto Frontier"
+  },
+  "Generalization Audit Protocol": {
+    "OODShift": "Zero-Shot Out-of-Distribution Domain Transfer",
+    "TemporalSplit": "Chronological Future-Holdout Evaluation",
+    "AdversarialPerturb": "Perturbation Robustness Stress Test"
+  }
+}

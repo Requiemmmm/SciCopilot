@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local outputs / large run artifacts
+artifacts/
+outputs/
+runs/
+logs/
+*.log
+
+# Model weights and caches
+models/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pkl
+
+# Secrets / local config
+.env
+.env.*
+private*
+secret*
+*credentials*
+*api_key*
+*token*
+
+# OS
+.DS_Store

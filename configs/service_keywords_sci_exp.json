@@ -1,0 +1,32 @@
+{
+  "Validation Split Protocol": {
+    "TimeSeriesSplit": ["TimeSeriesSplit"],
+    "GroupKFold": ["GroupKFold"],
+    "StratifiedKFold": ["StratifiedKFold"]
+  },
+  "Sentinel & Missing Imputation": {
+    "MedianImputer": ["SimpleImputer", "median"],
+    "KNNImputer": ["KNNImputer"],
+    "IterativeImputer": ["IterativeImputer"]
+  },
+  "Feature Scaling Pipeline": {
+    "RobustScaler": ["RobustScaler"],
+    "StandardScaler": ["StandardScaler"],
+    "QuantileTransformer": ["QuantileTransformer"]
+  },
+  "Statistical Hypothesis Test": {
+    "Wilcoxon": ["wilcoxon"],
+    "MannWhitneyU": ["mannwhitneyu"],
+    "PairedTTest": ["ttest_rel"]
+  },
+  "Multiple Testing Correction": {
+    "BenjaminiHochberg": ["false_discovery_control"],
+    "BenjaminiYekutieli": ["false_discovery_control", "by"],
+    "Bonferroni": ["bonferroni"]
+  },
+  "Calibration & Metric Protocol": {
+    "BrierScore": ["brier_score_loss"],
+    "MatthewsCorrcoef": ["matthews_corrcoef"],
+    "AveragePrecision": ["average_precision_score"]
+  }
+}

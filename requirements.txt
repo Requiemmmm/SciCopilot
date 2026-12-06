@@ -1,0 +1,13 @@
+# SciCOPILOT runtime requirements.
+# Pick hardware-specific torch wheels as needed; LLaDA-1.5 requires the
+# transformers 4.51.x API surface (newer 5.x releases break torch_dtype=).
+numpy
+pandas
+scipy
+scikit-learn
+pyyaml
+tqdm
+torch
+transformers==4.51.3
+accelerate
+openai

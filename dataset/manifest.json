@@ -1,0 +1,85 @@
+{
+  "title": "SciWorkflow-Bench — executable scientific workflow benchmark",
+  "description": "400 research tasks x 3 preference configurations = 1,200 executable instances, verified by isolated sandbox execution against leakage-free ground truth.",
+  "format": "JSON Lines. Each row contains a prompt, scenario labels, one main + two distractor preference configurations, and (for SciExp-Code) per-configuration numeric ground truth.",
+  "license": "Research use. Contact the authors before redistribution.",
+  "splits": [
+    {
+      "path": "dataset/science/sci_exp.jsonl",
+      "domain": "sci_exp",
+      "tasks": 280,
+      "configurations": 3,
+      "instances": 840,
+      "source_role": "sciworkflow_main_executable",
+      "sha256": "8002faec153e43086ef07326560edf03a269eb0e69456f5f6d523c92790a7c3f"
+    },
+    {
+      "path": "dataset/science/sci_agent.jsonl",
+      "domain": "sci_agent",
+      "tasks": 120,
+      "configurations": 3,
+      "instances": 360,
+      "source_role": "sciworkflow_main_executable",
+      "sha256": "ac1caebd1756aa7a94e4cd9d99e09cd09bc22ba40ce3db19340858a307f3feea"
+    },
+    {
+      "path": "dataset/science/sci_rebuttal.jsonl",
+      "domain": "sci_rebuttal",
+      "tasks": 40,
+      "configurations": 3,
+      "instances": 120,
+      "source_role": "sciworkflow_appendix_text",
+      "sha256": "8cd2f3afa0d3f477a185cdb4f099e403023f6e9045e827ec7106639820cc5adb"
+    },
+    {
+      "path": "dataset/science/sci_exp_stage_1.jsonl",
+      "domain": "sci_exp",
+      "tasks": 40,
+      "configurations": 3,
+      "instances": 120,
+      "source_role": "stage_stratified_view",
+      "sha256": "729ed82b056bace8a83af9ecee6d8e574742cff0e4bda730678aa383dfba6cee"
+    },
+    {
+      "path": "dataset/science/sci_exp_stage_2.jsonl",
+      "domain": "sci_exp",
+      "tasks": 90,
+      "configurations": 3,
+      "instances": 270,
+      "source_role": "stage_stratified_view",
+      "sha256": "8d805ae7b05f5aff886a45e5205b59a3e57135ee3ee0f2089e8db16e44f41282"
+    },
+    {
+      "path": "dataset/science/sci_exp_stage_3.jsonl",
+      "domain": "sci_exp",
+      "tasks": 95,
+      "configurations": 3,
+      "instances": 285,
+      "source_role": "stage_stratified_view",
+      "sha256": "106460ed57a5bc32136bde08c1edfe44619c02c9f3171ff6514f3d567a90070a"
+    },
+    {
+      "path": "dataset/science/sci_exp_stage_4.jsonl",
+      "domain": "sci_exp",
+      "tasks": 55,
+      "configurations": 3,
+      "instances": 165,
+      "source_role": "stage_stratified_view",
+      "sha256": "3f7b1711dd91318a1abc3e906ef6cc009bd5837578da3c9053838b8bc907d7fb"
+    }
+  ],
+  "fixtures": {
+    "path": "dataset/science/data/*.csv",
+    "count": 16,
+    "description": "Deterministic tabular, time-series, paired-run and grouped-cohort CSV datasets bound to SciExp-Code tasks."
+  },
+  "ground_truth": {
+    "path": "dataset/science/reference/sci_exp_ground_truth.json",
+    "sha256": "a30325df53292ddd64b68b36730bb4101cb771c445ad789f893fe1ae9aa86284",
+    "description": "Exact numeric values from a leakage-free reference implementation, keyed by <task_id>__cfg<k>. Never mounted into the execution sandbox."
+  },
+  "generator": {
+    "script": "scripts/build_science_benchmark.py",
+    "deterministic": true
+  }
+}
